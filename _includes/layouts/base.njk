@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-logo">
+        <img src="/assets/img/queens_co_heritage.png" alt="Queens County Heritage" class="logo-img">
+        <span class="site-title">Queens County Heritage</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="dropdown-toggle">Properties</a>
+            <ul class="dropdown">
+              <li><a href="/properties/tilley-house/">Tilley House</a></li>
+              <li><a href="/properties/loomcrofters-studio/">Loomcrofters Studio</a></li>
+              <li><a href="/properties/court-house/">Court House</a></li>
+              <li><a href="/properties/flower-house/">Flower House</a></li>
+            </ul>
+          </li>
+          <li><a href="/visit/">Visit</a></li>
+          <li><a href="/events/">Events</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/donate/" class="nav-donate">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      {% if title %}
+      <h1 class="page-title">{{ title }}</h1>
+      {% endif %}
+      {{ content | safe }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Queens County Heritage</h3>
+        <p>Preserving and sharing the heritage of Queens County, New Brunswick through four historic properties.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>
+          69 Front St., Gagetown, NB<br>
+          Canada E5M 1A4<br>
+          <a href="tel:5064882483">(506) 488-2483</a> (seasonal)<br>
+          <a href="mailto:info@queenscountyheritage.com">info@queenscountyheritage.com</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="/visit/">Hours, Fees &amp; Routes</a></li>
+          <li><a href="/events/">Events &amp; Exhibitions</a></li>
+          <li><a href="/exhibitions/">Virtual Exhibitions</a></li>
+          <li><a href="/shop/">Shop &amp; Membership</a></li>
+          <li><a href="/newsletters/">Newsletters</a></li>
+          <li><a href="/links/">Links</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <ul class="footer-links">
+          <li><a href="https://www.facebook.com/QCHeritage" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@qcheritage7026" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Queens County Heritage. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('is-open');
+    });
+
+    // Dropdown toggle for mobile
+    document.querySelectorAll('.dropdown-toggle').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        if (window.innerWidth < 900) {
+          e.preventDefault();
+          btn.parentElement.classList.toggle('is-open');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

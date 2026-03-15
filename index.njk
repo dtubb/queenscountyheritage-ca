@@ -1,0 +1,75 @@
+---
+layout: layouts/base.njk
+title: "Home"
+permalink: /
+---
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to Queens County Heritage</h1>
+    <p>Queens County is a microcosm of the provincial and national experience — spanning Indigenous heritage, Acadian settlement, Loyalist arrival, European migration, Confederation, the Depression era, and the World Wars. Explore our four historic properties in Gagetown and MacDonald's Corner, New Brunswick.</p>
+    <a href="/visit/" class="hero-cta">Plan Your Visit</a>
+  </div>
+</section>
+
+<section class="intro-section">
+  <p>Queens County Heritage preserves and shares the rich history of Queens County, New Brunswick through four historic properties. From the birthplace of a Father of Confederation to one of the province's oldest buildings, our sites bring centuries of history to life.</p>
+</section>
+
+<h2 class="section-title">Our Properties</h2>
+
+<div class="property-grid">
+
+  <div class="property-card">
+    <img src="/assets/img/main_img_1.jpg" alt="Tilley House">
+    <div class="property-card-body">
+      <h3>Tilley House</h3>
+      <p>A 1786 National Historic Site — birthplace of Sir Samuel Leonard Tilley, Father of Confederation. Features 19th-century New Brunswick artwork, furniture, clothing, and Indigenous cultural materials.</p>
+      <a href="/properties/tilley-house/" class="card-link">Learn more &rarr;</a>
+    </div>
+  </div>
+
+  <div class="property-card">
+    <img src="/assets/img/main_img_4.jpg" alt="Loomcrofters Studio">
+    <div class="property-card-body">
+      <h3>Loomcrofters Studio</h3>
+      <p>One of New Brunswick's oldest standing buildings, home to renowned hand weaving including the Royal Canadian Air Force Tartan and New Brunswick Tartan.</p>
+      <a href="/properties/loomcrofters-studio/" class="card-link">Learn more &rarr;</a>
+    </div>
+  </div>
+
+  <div class="property-card">
+    <img src="/assets/img/main_img_3.jpg" alt="Court House">
+    <div class="property-card-body">
+      <h3>Court House</h3>
+      <p>An 1836 Provincial Historic Site and one of New Brunswick's architectural gems. Explore court case history, sit in the judge's chair, and research genealogy.</p>
+      <a href="/properties/court-house/" class="card-link">Learn more &rarr;</a>
+    </div>
+  </div>
+
+  <div class="property-card">
+    <img src="/assets/img/main_img_2.jpg" alt="Flower House">
+    <div class="property-card-body">
+      <h3>Flower House</h3>
+      <p>An 1818 historic site at MacDonald's Corner on Washademoak Lake, dedicated to artist Anthony Flower's legacy with 19th-century artifacts and rotating exhibitions.</p>
+      <a href="/properties/flower-house/" class="card-link">Learn more &rarr;</a>
+    </div>
+  </div>
+
+</div>
+
+<section class="posts-section">
+  <h2 class="section-title">Recent Blog Posts</h2>
+  <ul class="post-list">
+    {%- for post in collections.posts | limit(6) %}
+    <li class="post-list-item">
+      <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+      <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+      <p class="excerpt">{{ post.content | excerpt }}</p>
+    </li>
+    {%- endfor %}
+  </ul>
+  <div class="view-all">
+    <a href="/blog/">View all posts &rarr;</a>
+  </div>
+</section>
