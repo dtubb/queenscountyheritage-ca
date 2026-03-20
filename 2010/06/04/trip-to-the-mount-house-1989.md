@@ -16,8 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/06/04/trip-to-the-mount-house-1989/
 ---
-[![Trip to the Mount House, 1989](assets/2005-104-3-VCwoozIQ0XfG.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/2005-104-3.jpg)
-
-Trip to the Mount House, 1989. Centre, left to right: Pal Hetherington, Dorothy Hetherington and Mary Colwell.
+<figure>
+<img src="/2010/06/04/assets/2005-104-3-VCwoozIQ0XfG.jpg" alt="Trip to the Mount House, 1989">
+<figcaption>Trip to the Mount House, 1989. Centre, left to right: Pal Hetherington, Dorothy Hetherington and Mary Colwell.</figcaption>
+</figure>
 
 Trip to the Mount House, June 1989, by the Historical Society courtesy of a cattle scow and Paul Nevers’ boat!  Student employees, Bruce Thomson and John Blaney were asked to come along to “help little old dears get on and off the scow.”  Turned out the little old dears were so excited they hopped on and off the barge with little assistance.  We’ve believed in the restorative powers of culture and heritage ever since!

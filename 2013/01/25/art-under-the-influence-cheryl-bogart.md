@@ -18,7 +18,9 @@ metadata:
 ---
 In these days of Wiis, iPods and other high-tech gadgets of the 21st century it may have been impossible to find that perfect gift for someone on your Christmas list.  Maybe a look back in time can provide some inspiration for next year or at least provide a distraction while your credit card bills start rolling in.
 
-[![doll, c 1900, porcelain with ribbon and yarn, gift of Elizabeth Worden, 1975 (1975.51.67)](assets/img_0542sm-iyUoH8ctFnj4.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/img_0542sm.jpg)
+<figure>
+<img src="/2013/01/25/assets/img_0542sm-iyUoH8ctFnj4.jpg" alt="doll, c 1900, porcelain with ribbon and yarn, gift of Elizabeth Worden, 1975 (1975.51.67)">
+</figure>
 
 doll, c 1900  
 porcelain with ribbon and yarn  
@@ -26,7 +28,9 @@ Gift of Elizabeth Worden, 1975 (1975.51.67)
 
 In the collection of Queens County Heritage are a number of items that at one time or another were Christmas gifts.  How do we know?  Oral histories and family traditions accompany some objects when they are acquired, but often we are even luckier with an inscription or note attached.  Toys and children’s items are rare simply because they were given to be used and handed down from one child to the next, making longevity and preservation difficult.  Items associated with a particular date or person, are even more valuable.  The earliest items that could be classified as toys that we know to be Christmas gifts are a wagon, a book and two dolls.  A porcelain headed doll with a crocheted body was given to Edith by Mary C about 1900. The doll’s head is of German origin and originally would have had arms and legs; however sometime in the early 20th century, the crocheted body was created.  This body is a replacement.  The identity of Edith and Mary C is lost at the moment and shaking the donor’s family tree so far has not dislodged them, but the original gift tag accompanied the doll when it was donated in 1975.   Visitors to the _Art Under the Influence_ exhibition will recall this doll as the inspiration for Cheryl Bogart’s painting, _Tied Up_.
 
-[![Cheryl Bogart (born 1947), painting: Tied Up, 2004, watercolour on paper, purchased in honour of 25 years faithful service by Cheryl Bogart as Secretary, Board of Directors, Queens County Heritage, 1986-2011 (2011.15)](assets/22-mm4I8fV6Nd1m.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/22.jpg)
+<figure>
+<img src="/2013/01/25/assets/22-mm4I8fV6Nd1m.jpg" alt="Cheryl Bogart (born 1947), painting: Tied Up, 2004, watercolour on paper, purchased in honour of 25 years faithful service by Cheryl Bogart as Secretary, Board of Directors, Queens County Heritage, 1986-2011 (2011.15)">
+</figure>
 
 Cheryl Bogart (born 1947)  
 painting: Tied Up, 2004  

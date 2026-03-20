@@ -16,15 +16,16 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/08/06/anthony-flower-and-the-old-masters/
 ---
-[![Madonna della seggiola](assets/raphael_madonna_della_seggiola-Wo7sBmXEQets.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/raphael_madonna_della_seggiolasmall.jpg)
-
-Madonna della seggiola by Raphael
+<figure>
+<img src="/2010/08/06/assets/raphael_madonna_della_seggiola-Wo7sBmXEQets.jpg" alt="Madonna della seggiola">
+<figcaption>Madonna della seggiola by Raphael</figcaption>
+</figure>
 
 As we know, Anthony Flower had a wide variety of interests when it came to his art.  One of the themes in the new exhibition, **_The Making of Anthony’s Art_**, which opens on Saturday, is his interest in copying the works of Italian master painters.
 
 Included in this new exhibition are copies of two fascinating works, _The Cumaean Sybil_ and _Madonna_ _della seggiola_ (The Seated Madonna), which in turn Anthony Flower reproduced.  The Madonna is by Raffaello Sanzio da Urbino, better known as Raphael (1483-1520), about 1513-1514.  The original work is an oil on panel, approximately 71 × 71 cm in size and is currently at Palazzo Pitti, Florence.
 
-__[![](assets/2871-the-cumaean-sibyl-domenic-HYSvRZEQwqjC.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/2871-the-cumaean-sibyl-domenichinosmall.jpg)__
+__![](/2010/08/06/assets/2871-the-cumaean-sibyl-domenic-HYSvRZEQwqjC.jpg)__
 
 The Cumaean Sybil by Domenichino
 

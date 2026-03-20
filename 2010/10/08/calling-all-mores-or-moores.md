@@ -18,9 +18,10 @@ metadata:
 ---
 Below is an updated version of an entry from early October.  By accident or providence, we aren’t sure which, significant details of the Joseph Moore and Hannah Sharp story came to light this week.  One of the exciting things about this line of work is discovering new things and figuring out various mysteries.
 
-[![Joseph Moore or More and Hannah Sharp](assets/2009-32-671-D9qE1XgEO0nJ.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/10/2009-32-671.jpg)
-
-Joseph Moore or More and Hannah Sharp
+<figure>
+<img src="/2010/10/08/assets/2009-32-671-D9qE1XgEO0nJ.jpg" alt="Joseph Moore or More and Hannah Sharp">
+<figcaption>Joseph Moore or More and Hannah Sharp</figcaption>
+</figure>
 
 The centerpiece of this entry is a marriage certificate dated 29 September 1835 for the marriage of Joseph Moore (or More) and Hannah Sharp.  Transcription:  
 New Brunswick  

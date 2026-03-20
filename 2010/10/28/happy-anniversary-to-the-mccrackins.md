@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/10/28/happy-anniversary-to-the-mccrackins/
 ---
-[![Marriage certificate, Richard McCrackin and Jane Mackim](assets/2009-32-711-vWAXsE0sLcea.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/10/2009-32-711.jpg)
-
-Marriage certificate, Richard McCrackin and Jane Mackim
+<figure>
+<img src="/2010/10/28/assets/2009-32-711-vWAXsE0sLcea.jpg" alt="Marriage certificate, Richard McCrackin and Jane Mackim">
+<figcaption>Marriage certificate, Richard McCrackin and Jane Mackim</figcaption>
+</figure>
 
 On 28 October 1835 Richard McCrackin, Parish of Hampstead, and Jane Mackim, also of Hampstead Parish, were married by George Jarvis.  The marriage was witnessed by John McKim and Andrew McClelland.  Richard McCrackin signed is own name to the certificate, however, Jane could only manage “her mark”, an x witnessed by the minister, indicating she could not read or write.
 

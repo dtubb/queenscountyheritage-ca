@@ -16,6 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/07/04/this-date-in-queens-county-history-2/
 ---
-[![](assets/2009-32-1671-W0KoQW2agOYq.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2009-32-1671.jpg)In the spirit of the Marry month comes the first of many marriage certificates from the 1830’s. This first one being July 4th 1839, handwritten marriage certificate, James B. Dingee to Eliza Jane Currier.
+<figure>
+<img src="/2010/07/04/assets/2009-32-1671-W0KoQW2agOYq.jpg" alt="">
+</figure>
+
+In the spirit of the Marry month comes the first of many marriage certificates from the 1830’s. This first one being July 4th 1839, handwritten marriage certificate, James B. Dingee to Eliza Jane Currier.
 
 We would also like to send a thank you to all the people who stopped by any of the Queens County Heritage buildings during community days and also a reminder that our museum gift shops are now open at the Flower House and Court House.

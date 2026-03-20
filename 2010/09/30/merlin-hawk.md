@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/09/30/merlin-hawk/
 ---
-[![Merlin Hawk](assets/1997-53-34-WKwH1xGhxSVC.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/1997-53-34.jpg)
-
-Merlin Hawk
+<figure>
+<img src="/2010/09/30/assets/1997-53-34-WKwH1xGhxSVC.jpg" alt="Merlin Hawk">
+<figcaption>Merlin Hawk</figcaption>
+</figure>
 
 This Merlin Hawk specimen was prepared by Leora Simpson (1856-1951) in September 1882.  The local post-mistress for many years, Miss Simpson appears in the 1891 Census and lists her occupation as “taxidermist”.  Part of a collection of over 100 bird specimens, this piece is one of the few tagged with a name and date.  The entire collection was given to the Gagetown School upon her death.  Hundreds of students will remember the cases and cabinets of birds that were kept in the library of the school.  In 1997, the school passed the collection of Queens County Heritage.  More details about the hawk:
 

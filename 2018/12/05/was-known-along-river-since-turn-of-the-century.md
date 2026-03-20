@@ -30,9 +30,10 @@ Barry understood horses.  It was his proud boast that he “could put a horse t
 
 For several years \[he\] drove the late Dr. JA Casswell on his rounds, shovelling snowbanks and clearing a track ahead of them across the river, so that some sufferer might get help in time.  Trained nurses were few then; and on one occasion, he assisted Dr. Casswell in amputating the leg of a man weakened by gangrene.
 
-[![The familiar Hector House on Front Street, Gagetown](assets/73805_large-ANlur7GsLnZT.jpg)](https://queenscountyheritage.wordpress.com/2018/12/05/was-known-along-river-since-turn-of-the-century/73805_large/)
-
-The familiar Hector House on Front Street, Gagetown
+<figure>
+<img src="/2018/12/05/assets/73805_large-ANlur7GsLnZT.jpg" alt="The familiar Hector House on Front Street, Gagetown">
+<figcaption>The familiar Hector House on Front Street, Gagetown</figcaption>
+</figure>
 
 Included in his lifetime of work, he lit the first street lights in Gagetown, – oil burning lanterns at the street corners. Before the days of electrical refrigeration, he cut ice for half the people of Gagetown, hauling the big blocks by sled to their icehouses, to be bedded down in sawdust for summer use.  From the time the Gagetown Fire Brigade was established back in 1912, he was one of its most active members, no ladder being too high, or tricky spot too difficult.  He worked as deck hand on the river steamers, the “May Queen”, “David Weston” and others, in the days when these craft were the main means of transportation.
 

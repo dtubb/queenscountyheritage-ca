@@ -16,33 +16,38 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/02/05/all-in-the-family-the-artist/
 ---
-[![Marcus Wellington Cox, gift of Verna Mitton, 2010](assets/macdonald1a-WxmjTtSRbOSP.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/01/macdonald1a.jpg)
-
-Marcus Wellington Cox, gift of Verna Mitton, 2010 © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2011/02/05/assets/macdonald1a-WxmjTtSRbOSP.jpg" alt="Marcus Wellington Cox, gift of Verna Mitton, 2010">
+<figcaption>Marcus Wellington Cox, gift of Verna Mitton, 2010 © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 As noted in the previous entry, it is always exciting to receive a work of art that is signed and dated.  Both of the drawings are signed F.S. Mac, and dated June 1892.  F.S. Mac turned out to be Frank Smith MacDonald.  Frank was born 20 August 1869, the 7th child and 6th son of Reverend Alexander Black MacDonald (1831-1913) and Jemima MacDonald (1830-1912) of MacDonald’s Corner, and the nephew of Dr. Malcolm MacDonald (1836-1916) from whose house the drawings were purchased in the 1970s. Reverend A.B. was descended from the Donald MacDonald (1763-1842) line of MacDonalds who settled at Coverdale, near present day Moncton and later at Canaan, Queens County.  Jemina was descended from the Loyalist Alexander MacDonald line of McDonald’s Point, Queens County.  The two families inter-married often in the 19th century, making for a genealogical hornet’s nest!
 
-[![Frank Smith MacDonald signature](assets/macdonald2b-GP55UV5b6AWU.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/01/macdonald2b.jpg)
-
-Frank Smith MacDonald signature
+<figure>
+<img src="/2011/02/05/assets/macdonald2b-GP55UV5b6AWU.jpg" alt="Frank Smith MacDonald signature">
+<figcaption>Frank Smith MacDonald signature</figcaption>
+</figure>
 
 Reverend A.B. MacDonald’s father and Frank’s grandfather was Alexander Black MacDonald (1794-1880), son of Donald MacDonald.  This Alexander married Janet Hendry (1795-1887) in 1818 and had seven children, including Dr. Malcolm MacDonald.  Janet Hendry MacDonald kept a journal of daily events in the mid-19th century which was published as part of _Those Days are Gone Away_ in the early 1980s. According to _The MacDonald’s of the Washademoak Lake_ by Kenneth Christie and Marion Reicker, the Reverend A.B. MacDonald family were “remarkably brilliant and gifted in music, writing, painting or sketching, and oratory.”  Several of his children migrated to the United States, enjoying careers in journalism, dentistry and business.
 
-[![Captain Calvin N. Morrell and Frank S. MacDonald, 28 November 1889](assets/frankmacdonald1-GOyeTpoPsQIo.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/02/frankmacdonald1.jpg)
-
-Captain Calvin N. Morrell and Frank S. MacDonald, 28 November 1889
+<figure>
+<img src="/2011/02/05/assets/frankmacdonald1-GOyeTpoPsQIo.jpg" alt="Captain Calvin N. Morrell and Frank S. MacDonald, 28 November 1889">
+<figcaption>Captain Calvin N. Morrell and Frank S. MacDonald, 28 November 1889</figcaption>
+</figure>
 
 Little is known of Frank MacDonald’s early years, however it is expected he attended the local grammar schools and enjoyed the ups and downs of rural life along the Washademoak.  As part of a large extended family, the comings and goings of his aunts, uncles and cousins would have provided a lively and entertaining boyhood. In the 1871 and 1881 census records, he is listed as being at home.  Some time in the late 1880s young Frank left home; there is a suspicion that he was sent to sea for health reasons, but that is unconfirmed at this point.  In the Queens County Heritage collection is a photograph of Frank in one of several MacDonald Family Albums. He is pictured with Captain Calvin N. Morrell “aboard” a ship.  The photograph is inscribed on the back: Capt. C.N. Morrell, Frank S. MacDonald, Best Wishes for a Merry Christmas and a Happy New Year, 28 November 1889.  Obviously something the twenty year old Frank sent home to his family for Christmas 1889 and clearly a trip and a person he wished to document.
 
-[![Photograph inscription](assets/frankmacdonald3-VF4x2gjFnuNz.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/02/frankmacdonald3.jpg)
-
-Photograph inscription
+<figure>
+<img src="/2011/02/05/assets/frankmacdonald3-VF4x2gjFnuNz.jpg" alt="Photograph inscription">
+<figcaption>Photograph inscription</figcaption>
+</figure>
 
 The photograph was made by W.S. Martin, 217 Bute Road, Cardiff, Wales.  Given the way the inscription is written on the reverse, it seems Captain Morrell is the mustached man on the left, Frank MacDonald is on the right; the binoculars in the hand of the man on the left would also indicate that is the captain.  Both are smartly dressed, Frank in particular with striped pants, gloves, bowler hat and well shined shoes.  A visible break in the decking of the ship near the feet of the men shows that the photo was done in a studio with a ship’s deck for a backdrop.  That said, however, the cabin looks similar to that of the _Highlands_, a ship known to be in Cardiff in November-December 1889, and of which Calvin Morrell was the captain.
 
-[![Highlands by George F. Gregory, 1884. Collection of the New Brunswick Museum](assets/1968-45-1-suSyGnpiEwwe.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/02/1968-45-1.jpg)
-
-Highlands by George F. Gregory, 1884. Collection of the New Brunswick Museum
+<figure>
+<img src="/2011/02/05/assets/1968-45-1-suSyGnpiEwwe.jpg" alt="Highlands by George F. Gregory, 1884. Collection of the New Brunswick Museum">
+<figcaption>Highlands by George F. Gregory, 1884. Collection of the New Brunswick Museum</figcaption>
+</figure>
 
 The _Highlands_, a 1250 ton barque, was built in Saint John in 1883 by David Lynch, Portland, one of the large and famous New Brunswick shipbuilders.  The ship joined the equally famous Troop Fleet after construction and was soon engaged in an Atlantic run from England to Brazil, New York, Poland and on occasion, Saint John.  Captain Morrell was born in Yarmouth, Nova Scotia, 29 November 1855, the son of Captain Calvin Morrell Sr.  According to his obituary supplied to us by great-granddaughter, Sandra Guinan, he began his career as a mariner very early in life and after learning the ropes, was in command of a ship.  For many years he was employed by Troop & Sons, the famous Saint John shipping family and company.  On 16 September 1882 he married Lois A. Pitman but in the 1891 Census, he is listed as widowed with occupation of Master Mariner of Sailing Vessel and he could read and write.  On 5 September 1893 he married Lily Cavanagh (Lillian in the 1901 census), and by the 1911 census, the 55 year old Captain Morrell also had a nine year old daughter, Dorothy, born 1902, and had retired from the sea since he is listed as a Methodist farmer at Yarmouth.  Captain Morrell died 16 November 1917 and was remembered as a “highly esteemed and respected citizen.  Of genial, good-natured disposition he was liked by all who knew him and his death will be deplored.”  The _Highlands_, known for speed like all New Brunswick built ships, continued in service until 1906, making 10 voyages around the Atlantic, including stops in Saint John in 1891 and on its way to Philadelphia in 1898.  Other ports of call included Rio de Janeiro, New York, Liverpool and ports in Poland.
 
@@ -50,21 +55,24 @@ Did Frank participate in some of these other voyages?  At this point we don’t
 
 Here is what is possible given the evidence: financed in whole or in part by his uncle, Dr. Malcolm MacDonald, Frank may have left New Brunswick in the fall of 1889, catching the _Highlands_ at New York, sailing to Liverpool, Cardiff, Rio de Janeiro, Poland, New York, and finally back to Saint John.  Was he traveling or working on the ship?  The suggestion that he was sent to sea for health reasons fits, but we don’t know.  Did he return home because of illness?  Again we do not know.  He certainly looks fit enough in the 1889 photograph.  We’ve been told of a possible travel log kept by Frank, however efforts to date have not found it.
 
-[![Reverend James Austin Smith, Gift of Verna Mitton, 2010](assets/macdonald2a-ahX1rstWGsZO.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/01/macdonald2a.jpg)
-
-Reverend James Austin Smith, Gift of Verna Mitton, 2010 © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2011/02/05/assets/macdonald2a-ahX1rstWGsZO.jpg" alt="Reverend James Austin Smith, Gift of Verna Mitton, 2010">
+<figcaption>Reverend James Austin Smith, Gift of Verna Mitton, 2010 © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 The next thing we know for sure is that Frank is home in MacDonald’s Corner in 1891 and in June 1892, he creates the two drawings.  The motivation for the portraits presents another intriguing mystery.  On 8 August 1892 the Saint John Daily Sun noted, “Narrows (Queens Co.) Aug. 5 – An event of more than ordinary interest took place at the Narrows on Wednesday eve., 3rd inst. On this occasion, Dr. M.C. MacDonald and Hulda Cox, both of Cambridge, were united in marriage. Rev. M.P. King performed the marriage ceremony.”  This was the long awaited marriage between 56 year old Dr. Malcolm MacDonald and 50 year old Hulda Cox.  Dr. MacDonald had boarded with Hulda’s family since the time he began his medical practice in the 1860s.  By 1892, Hulda’s father, Marcus (the possible subject of one of the drawings), had died, and her step mother, Elizabeth was quite elderly, dying the next spring in April 1893.  Having known each other and lived side by side for so many years, and given the awkwardness of the diminishing household, it was probably logical to make it all legal and respectable!  We are sure there is a Valentine’s love story here that may be explored later . . . something for another day.
 
-[![Belyea Family version](assets/gh-z13Ix7oEU1WX.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/01/gh.jpg)
-
-Belyea Family version
+<figure>
+<img src="/2011/02/05/assets/gh-z13Ix7oEU1WX.jpg" alt="Belyea Family version">
+<figcaption>Belyea Family version</figcaption>
+</figure>
 
 Given the excitement with which the community and families probably greeted Dr. Malcolm and Hulda’s nuptials, “the event of more than ordinary interest”, it is possible Frank presented the drawings to his uncle and new aunt as a wedding gift.  Certainly there was quite a celebration.  Dr. MacDonald notes in his day book for August 1892: $31.50 for a new suit, $20 for minister’s fees,  and $2 for a “treat for Band”.  The previous month, July 1892, as part of a trip to Saint John, he noted $49 for a watch and chain, $4 for a ring, and other expenses for hat, gloves, collars, cuffs, studs, ties, and boots.  At about the same time, Frank did the copy of the drawing of the bearded man with the furrowed brow, Marcus Wellington Cox, that ended up in the Belyea household, however he did not sign or date that version.  The Belyea version is slightly larger, but was originally framed identically to the drawings from the Dr. MacDonald house.
 
-[![Frank MacDonald tombstone](assets/im004438-lIm66UutdXsR.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/02/im004438.jpg)
-
-Frank MacDonald tombstone
+<figure>
+<img src="/2011/02/05/assets/im004438-lIm66UutdXsR.jpg" alt="Frank MacDonald tombstone">
+<figcaption>Frank MacDonald tombstone</figcaption>
+</figure>
 
 Frank does not appear in any official record again until December 1893.  On 4 January 1894, the Saint John Daily Sun reported, “Narrows (Queens Co.) Jan. 2 – People here heard with regret of the death of Frank MacDonald sixth s/o Rev. A.B. MacDonald and Jemima MacDonald, 24th year. He leaves father and mother, six brothers and one sister. His funeral took place at MacDonald Corner today.”  Later in the month, 17 January 1894 the Saint John Messenger and Visitor reported, “Frank Smith McDonald \[sic\] s/o Rev. A.B. McDonald \[sic\] fell asleep in Jesus eve. Dec. 29, 1893, age 24 years. Rev. G.W. Springer assisted the pastor in the services.”  Frank is buried at the MacDonald’s Corner Baptist Church near his many family members.  Curiously, there is a glaring error on his tombstone.  It is inscribed Frank “L” MacDonald; very odd considering all other references are to Frank Smith or Frank S.  According to family lore, the cause of death was tuberculosis, a common ailment of the late 19th century.
 

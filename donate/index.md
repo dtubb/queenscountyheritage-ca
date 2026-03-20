@@ -6,6 +6,8 @@ permalink: /donate/
 
 ## Building the Legacy! Your Support Warms Our Hearts!
 
+![Christmas in the Village, 2012](/assets/img/CinV2012.jpg)
+
 The devotion of volunteers, kudos from visitors, and generous donations from supporters warm our hearts all year long.
 
 ## Impact of Your Donations

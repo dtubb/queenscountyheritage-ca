@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/09/16/loyalist-of-the-day-sylvester-wright/
 ---
-[![ladder-back rocker, c. 1855, painted pine, gift of Phyllis Hector, 1967 (1967.58)](assets/1967-58-pRVgwGDOVYdE.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/09/1967-58.jpg)
-
-ladder-back rocker, c. 1855, painted pine, gift of Phyllis Hector, 1967 (1967.58)
+<figure>
+<img src="/2011/09/16/assets/1967-58-pRVgwGDOVYdE.jpg" alt="ladder-back rocker, c. 1855, painted pine, gift of Phyllis Hector, 1967 (1967.58)">
+<figcaption>ladder-back rocker, c. 1855, painted pine, gift of Phyllis Hector, 1967 (1967.58)</figcaption>
+</figure>
 
 Queens County Heritage is fortunate to have a tangible link to the fascinating history of Black Loyalists in the form of a ladder-back rocker made about 1855 by Sylvester Wright (1836-1893).  This type of chair is typical of the late 18th and early 19th centuries in New Brunswick.  Made of readily available wood, the pattern was easy to follow and made for an inexpensive and solid chair; rockers are rare, but not unusual.  The finish appears to be original, and if not from 1855, quite early nevertheless.
 

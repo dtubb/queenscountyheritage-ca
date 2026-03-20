@@ -15,4 +15,4 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/08/19/summers-almost-over/
 ---
-Hey everyone in case you haven’t noticed summer is almost over and fall is just around the corner! The three museums of Queens County Heritage (The Tilley House, The Anthony Flower House and the Court House) are open every day 10-5[![](assets/2009-32-601-TuPq0ddc1He4.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/2009-32-601.jpg) come check us out before the summer is over! Also this date in history – handwritten marriage certificate, Robert Watts to Mary Ann Miller, 19 August 1835.
+Hey everyone in case you haven’t noticed summer is almost over and fall is just around the corner! The three museums of Queens County Heritage (The Tilley House, The Anthony Flower House and the Court House) are open every day 10-5![](/2010/08/19/assets/2009-32-601-TuPq0ddc1He4.jpg) come check us out before the summer is over! Also this date in history – handwritten marriage certificate, Robert Watts to Mary Ann Miller, 19 August 1835.

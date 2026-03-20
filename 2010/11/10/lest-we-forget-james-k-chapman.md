@@ -18,9 +18,10 @@ metadata:
 ---
 James Keith Chapman was born in 1919, the son of Harry Keith Chapman (1891-1973) and Hazel McGowan (1893-1988) of Gagetown.  He was educated at the Gagetown Grammar School, the Provincial Normal School, the University of New Brunswick, and at King’s College, university of London where he earned a Doctorate in British Imperial History.  Young Jim had a sister, Irene, and a brother, Charles.
 
-[![James K. Chapman World War II medals](assets/2000-7-NBLR8ASEuPl4.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/11/2000-7.jpg)
-
-James K. Chapman World War II medals
+<figure>
+<img src="/2010/11/10/assets/2000-7-NBLR8ASEuPl4.jpg" alt="James K. Chapman World War II medals">
+<figcaption>James K. Chapman World War II medals</figcaption>
+</figure>
 
 In 1941 he married Rhoda Wilson at Fredericton.  During World War II, Chapman served five and half years in the Royal Canadian Air Force as a navigator with two years on a torpedo squadron overseas.  The medals featured in this entry belonged to James Chapman and are, left to right:  1939-45 Star, Atlantic Star, Defence Medal, Canadian Volunteer Service Medal (the maple leaf bar denotes 60 days service outside of Canada), War Medal 1939-45.
 

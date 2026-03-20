@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/08/10/mystery-man-identified/
 ---
-[![Henry Peter Brougham, 1st Baron Brougham and Vaux (1778–1868)](assets/2008-51-Wiu6OUQxeOQe.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/2008-51.jpg)
-
-Henry Peter Brougham, 1st Baron Brougham and Vaux (1778–1868) © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2010/08/10/assets/2008-51-Wiu6OUQxeOQe.jpg" alt="Henry Peter Brougham, 1st Baron Brougham and Vaux (1778–1868)">
+<figcaption>Henry Peter Brougham, 1st Baron Brougham and Vaux (1778–1868) © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 If you ever wondered why we work in a museum, here’s why:  you never know what you are going to find out next!
 

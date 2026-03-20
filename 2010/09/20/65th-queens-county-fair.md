@@ -16,26 +16,30 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/09/20/65th-queens-county-fair/
 ---
-[![Booth in the Exhibition Hall](assets/img_4691-XszyDluEuTya.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/img_4691.jpg)  
-
-Booth in the Exhibition Hall
+<figure>
+<img src="/2010/09/20/assets/img_4691-XszyDluEuTya.jpg" alt="Booth in the Exhibition Hall">
+<figcaption>Booth in the Exhibition Hall</figcaption>
+</figure>
 
 The 65th Annual Queens County Fair wrapped up Sunday afternoon.  Great weather overall, thousands of people, good times and good food, lots of promotion for Queens County Heritage and a good number of sales in the shop.
 
-[![Flower House Garden vegetables in background](assets/img_4693-F3aHbEMPAbOw.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/img_4693.jpg)
-
-Flower House Garden vegetables in background
+<figure>
+<img src="/2010/09/20/assets/img_4693-F3aHbEMPAbOw.jpg" alt="Flower House Garden vegetables in background">
+<figcaption>Flower House Garden vegetables in background</figcaption>
+</figure>
 
 We spoke to almost 600 people at the booth in the Exhibition Hall.  Many thanks to Mary Anne, Heather, Brittany, Cath and Bruce for keeping things under control, tidy and open and welcoming to those who dropped by to chat.  We sold dozens of books, cards, pencils, t-shirts, mugs, key chains and coasters along with a little raffle of products.  And oh yes, we did manage to have a basket of produce from the Flower House garden – green beans, cabbages, turnips and onions!
 
-[![Small Engine Group, Court House Grounds](assets/img_4697-bWroUP055rvC.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/img_4697.jpg)
-
-Small Engine Group, Court House Grounds
+<figure>
+<img src="/2010/09/20/assets/img_4697-bWroUP055rvC.jpg" alt="Small Engine Group, Court House Grounds">
+<figcaption>Small Engine Group, Court House Grounds</figcaption>
+</figure>
 
 Next door at the Court House – thanks again to Jo, Corey, Mary Anne, Heather, Shawna and Cath for hosting about 1000 people at the shop and Stitch in Time quilt exhibition.  Outside on Saturday and Sunday were the Antique Small Engine boys and their toys – a fun addition for the weekend.
 
-[![George the Pig](assets/img_4704-zG3Mzv36vcbM.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/img_4704.jpg)
-
-George the Pig
+<figure>
+<img src="/2010/09/20/assets/img_4704-zG3Mzv36vcbM.jpg" alt="George the Pig">
+<figcaption>George the Pig</figcaption>
+</figure>
 
 By Sunday afternoon we were all ready, like George the Pig, to chill out on a bed of hay for a nap. For more images of the Fair including a video of the ox pull, visit us on Facebook.

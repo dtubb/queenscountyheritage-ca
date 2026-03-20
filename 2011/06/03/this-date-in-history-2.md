@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/06/03/this-date-in-history-2/
 ---
-[![Yours truly, LA Tilley](assets/1999-02b-BQ0zVQueTSvu.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/06/1999-02b.jpg)
-
-Yours truly, LA Tilley
+<figure>
+<img src="/2011/06/03/assets/1999-02b-BQ0zVQueTSvu.jpg" alt="Yours truly, LA Tilley">
+<figcaption>Yours truly, LA Tilley</figcaption>
+</figure>
 
 Leonard Arthur Tilley signed this photograph of himself 3 June 1873.  LA Tilley was born 19 November 1852 the fifth child and second son of Samuel Leonard Tilley and his first wife, Julia Ann Hanford.  On the 27 April 1876 he married Alice Wilmouth Purdy, the daughter of John Dean Purdy, at St. John’s Church, Saint John.  At the time of his marriage, Leonard Arthur was living in Toronto.
 

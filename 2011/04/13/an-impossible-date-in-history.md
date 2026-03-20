@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/04/13/an-impossible-date-in-history/
 ---
-[![William Foster marriage to Eleanor Huggard, 31 April 1837](assets/2009-32-1201-SdeC9nK2waUd.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/04/2009-32-1201.jpg)
-
-William Foster marriage to Eleanor Huggard, 31 April 1837
+<figure>
+<img src="/2011/04/13/assets/2009-32-1201-SdeC9nK2waUd.jpg" alt="William Foster marriage to Eleanor Huggard, 31 April 1837">
+<figcaption>William Foster marriage to Eleanor Huggard, 31 April 1837</figcaption>
+</figure>
 
 Ok, now we’ve heard everything.  We all know about 29 February and leap year, however this is a new one . . .
 

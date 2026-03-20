@@ -17,9 +17,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2013/01/17/art-under-the-influence-mary-pratt/
 ---
-![Mary Pratt (born 1935), drawing: Hon. William John West, Q.C. of Coles Island, 1969, graphite on paper, gift of the Honourable William John West, 1975 (1975.34.1a)](assets/19-Yv7O3u551r6n.jpg)
-
-Mary Pratt (born 1935) drawing: Hon. William John West, Q.C. of Coles Island, 1969 graphite on paper Gift of the Honourable William John West, 1975 (1975.34.1a) © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2013/01/17/assets/19-Yv7O3u551r6n.jpg" alt="Mary Pratt (born 1935), drawing: Hon. William John West, Q.C. of Coles Island, 1969, graphite on paper, gift of the Honourable William John West, 1975 (1975.34.1a)">
+<figcaption>Mary Pratt (born 1935) drawing: Hon. William John West, Q.C. of Coles Island, 1969 graphite on paper Gift of the Honourable William John West, 1975 (1975.34.1a) © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 In 1969, the [Honourable William West](http://https://queenscountyheritage.wordpress.com/2013/01/15/art-under-the-influence-william-west/ "William West")’s daughter, well-known Canadian artist Mary Pratt gave two drawings to our collection.  One of her father, shown here, and one of her father’s judicial colleague and fellow Queens County boy, the Honourable Arthur Reid Slipp.  Mary Frances Pratt, was born 15 March 1935 in Fredericton, New Brunswick and specializes in still life realist paintings.  She attended Mount Allison University, studying Fine Arts under such famous painters as Alex Colville and Lawren P. Harris.  While at Mount Allison, Mary met her husband, prominent Newfoundland artist, Christopher Pratt and following their marriage, she moved to Newfoundland.
 

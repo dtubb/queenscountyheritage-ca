@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/10/01/dissolution-of-a-cutter/
 ---
-[![Dissolution of a Cutter](assets/2009-39-lwF2CjgZjQMF.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/10/2009-39.jpg)
-
-Dissolution of a Cutter
+<figure>
+<img src="/2010/10/01/assets/2009-39-lwF2CjgZjQMF.jpg" alt="Dissolution of a Cutter">
+<figcaption>Dissolution of a Cutter</figcaption>
+</figure>
 
 Happy October!  In honour of the first day of the month, today we are featuring one of the newest and oldest additions to the museum collection.  This engraving, titled _Dissolution of a Cutter_, is by Benjamin Thomas Pouncey, an English printmaker, after a painting by John Kitchingman, and published 1 October 1785.  The print itself notes that it is from “an Original Picture in the Possession of Mr. Newton.”
 

@@ -15,8 +15,9 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/20/this-date-in-history/
 ---
-[![Berner Oberland, St. Mauritius Church](assets/kirche_oberwil_1-a9ijrH9jBQQw.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/kirche_oberwil_1.jpg)
-
-Berner Oberland, St. Mauritius Church
+<figure>
+<img src="/2010/07/20/assets/kirche_oberwil_1-a9ijrH9jBQQw.jpg" alt="Berner Oberland, St. Mauritius Church">
+<figcaption>Berner Oberland, St. Mauritius Church</figcaption>
+</figure>
 
 James H. Flower received a postcard mailed from Ireland on 20 July 1979, that features this church, St. Mauritius, Switzerland.  I wonder what Anthony Flower would have made of the image – watercolour? oil?  pencil sketch?  The postcard was found in the summer kitchen at the Flower House and is from “Dorothy”, who was apparently on a extended trip through Europe.

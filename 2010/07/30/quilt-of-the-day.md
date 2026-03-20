@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/30/quilt-of-the-day/
 ---
-[![Log Cabin quilt made by Elizabeth Jane Camp Foshay](assets/2001-18-fI8K7ucyZKWD.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2001-18.jpg)
-
-Log Cabin quilt made by Elizabeth Jane Camp Foshay
+<figure>
+<img src="/2010/07/30/assets/2001-18-fI8K7ucyZKWD.jpg" alt="Log Cabin quilt made by Elizabeth Jane Camp Foshay">
+<figcaption>Log Cabin quilt made by Elizabeth Jane Camp Foshay</figcaption>
+</figure>
 
 In honour of the _**Stitch in Time**_ exhibition that open this Sunday, 1 August and runs until the Queens County Fair, we are launching a new feature on the blog called Quilt of the Day.
 

@@ -10,6 +10,8 @@ Visit our shop at the Tilley Emporium, Gagetown. A wide range of unique gifts fr
 
 ## Featured Products
 
+![MacDonalds Corner Books](/assets/img/MacDonaldsCornerBooks.jpg)
+
 ### MacDonalds Corner Community History
 
 *MacDonalds Corner, NB: The Making of a History "The People"* by Margaret-Anne and Dale Ashfield.

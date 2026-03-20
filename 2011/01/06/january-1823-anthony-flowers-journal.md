@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/01/06/january-1823-anthony-flowers-journal/
 ---
-[![Anthony Flower's Journal, January 1823](assets/2009-33-12-T0i3dOj1tESg.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/01/2009-33-12.jpg)
-
-Anthony Flower's Journal, January 1823
+<figure>
+<img src="/2011/01/06/assets/2009-33-12-T0i3dOj1tESg.jpg" alt="Anthony Flower's Journal, January 1823">
+<figcaption>Anthony Flower's Journal, January 1823</figcaption>
+</figure>
 
 As 2011 marches on swiftly with a little snow, a little wind,a little ice, a little cold, and at least today, LOTS of sunshine, here is a look back at Queens County in January 1823 from Anthony Flower’s Journal.  Keep in mind, at this point Anthony had only been in New Brunswick for 5-6 years, he was married and his son Cornelius was an infant.
 

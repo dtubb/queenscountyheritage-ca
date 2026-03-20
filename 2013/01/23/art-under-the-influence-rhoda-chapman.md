@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2013/01/23/art-under-the-influence-rhoda-chapman/
 ---
-![Rhoda Chapman, drawing: The Country Store, 1980, pen and ink on paper, gift of Dr. James K. Chapman, 1997 (1997.70)](assets/20-X1d9u7lbGMGU.jpg)
-
-Rhoda Chapman drawing: The Country Store, 1980 pen and ink on paper Gift of Dr. James K. Chapman, 1997 (1997.70) © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2013/01/23/assets/20-X1d9u7lbGMGU.jpg" alt="Rhoda Chapman, drawing: The Country Store, 1980, pen and ink on paper, gift of Dr. James K. Chapman, 1997 (1997.70)">
+<figcaption>Rhoda Chapman drawing: The Country Store, 1980 pen and ink on paper Gift of Dr. James K. Chapman, 1997 (1997.70) © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 This drawing is one of a series prepared by Rhoda Chapman for her husband, Dr. James Chapman, for his book, _River Boy_.  The scene is of the Weston Store, the large stone store/building on Front Street, one of several in the village, and a gathering place for local gentlemen to chat, discuss politics, the price of lumber or potatoes, and so on.  For a young boy growing up in the 1920s and 1930s, it was the source of all knowledge!  Previously owned by the McKeague family, the stone building replaced a wooden structure that burned about 1917.
 

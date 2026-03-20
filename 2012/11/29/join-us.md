@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2012/11/29/join-us/
 ---
-[![](assets/3-DE73JmXTGjuI.jpg)](https://queenscountyheritage.wordpress.com/2012/11/29/join-us/attachment/691/)
-
-Life at the Lakes 2012
+<figure>
+<img src="/2012/11/29/assets/3-DE73JmXTGjuI.jpg" alt="">
+<figcaption>Life at the Lakes 2012</figcaption>
+</figure>
 
 Hello Members and Friends!
 
@@ -29,9 +30,10 @@ Your membership, combined with thesupport we receive from government, private do
 
 • We staged the highly successful ‘signature’ exhibition “Art Under the Influence”, a War of 1812 exhibition, the provincial Heritage Fair Showcase, our popular annual Tilley Birthday Bash, Ghost Walk & Dessert Theatre, concerts, book fairs, community festivals and fairs, and much more!
 
-[![](assets/2012-5-121-0YuGAHTKMAQ7.jpg)](https://queenscountyheritage.wordpress.com/2012/11/29/join-us/2012-5-12-2/)
-
-Needlework by Alice Hesketh Smith, 1843, gift of Reverend Canon John Cropper Smith, 2012
+<figure>
+<img src="/2012/11/29/assets/2012-5-121-0YuGAHTKMAQ7.jpg" alt="">
+<figcaption>Needlework by Alice Hesketh Smith, 1843, gift of Reverend Canon John Cropper Smith, 2012</figcaption>
+</figure>
 
 •Dozens of treasures have been added to the collections
 

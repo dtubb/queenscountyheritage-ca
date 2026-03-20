@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/09/13/quilt-of-the-day-6/
 ---
-[![Contrary Wife Pattern](assets/2010-114-9small-viI6TZ6eOBkg.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/2010-114-9small.jpg)
-
-Contrary Wife Pattern
+<figure>
+<img src="/2010/09/13/assets/2010-114-9small-viI6TZ6eOBkg.jpg" alt="Contrary Wife Pattern">
+<figcaption>Contrary Wife Pattern</figcaption>
+</figure>
 
 This fine quilt was purchased by Queens County Heritage at an estate auction earlier in the year.  On first glance it looks like an ordinary nine patch pattern, however on closer examination it is a pattern called Contrary Wife – as if to demonstrate the contrariness, every now and then one of the triangular pieces of the pattern goes in a different direction!  The white blocks exhibit some of the finest quilting in the museum collection and the overall condition is very good, indicating this was a special piece.
 

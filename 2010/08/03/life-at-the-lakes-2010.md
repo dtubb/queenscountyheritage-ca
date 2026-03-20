@@ -16,7 +16,7 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/08/03/life-at-the-lakes-2010/
 ---
-****[![Life at the Lakes 2010](assets/latl2010small-SaJkExFRN7K0.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/latl2010small.jpg)****
+****![Life at the Lakes 2010](/2010/08/03/assets/latl2010small-SaJkExFRN7K0.jpg)****
 
 Life at the Lakes 2010
 
@@ -26,15 +26,17 @@ _Coined “The treasure hunt with a twist” by local artists & business owners_
 
 **_Cambridge-Narrows, New Brunswick – August7&8 2010_** – The Village of Cambridge-Narrows, the Washademoak Region Chamber of Commerce & Queens County Heritage are pleased to announce the upcoming sponsored event “Life At The Lakes”.
 
-[![Mott's Landing Vineyard](assets/gallery2009-9-FDeemVOhzMmE.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/gallery2009-9.jpg)
-
-Mott's Landing Vineyard
+<figure>
+<img src="/2010/08/03/assets/gallery2009-9-FDeemVOhzMmE.jpg" alt="Mott's Landing Vineyard">
+<figcaption>Mott's Landing Vineyard</figcaption>
+</figure>
 
 “We believe this is an important step in helping to not only increase local awareness of artisans & businesses that are located within the river valley region, but to also aid in gaining realization from business owners that larger markets for their trades exist. With the distance that some businesses are located away from major highways, government recognition is not always possible. Hopefully this event will change that!” explains Tom Nisbet President of the Chamber of Commerce.
 
-[![Anthony Flower House](assets/anthony-flower-poster-Plclh0zGghI7.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/anthony-flower-poster.jpg)
-
-Anthony Flower House
+<figure>
+<img src="/2010/08/03/assets/anthony-flower-poster-Plclh0zGghI7.jpg" alt="Anthony Flower House">
+<figcaption>Anthony Flower House</figcaption>
+</figure>
 
 Queens County Heritage President, Bruce Thomson, notes that “it is a pleasure to work with a community that values culture, heritage, and the natural environment along with a strong entrepreneurial spirit.”  Thomson gives full marks to the spirit of cooperation between the various organizers – business owners, artists, artisans, educators, historians and musicians.  “This type of event cannot be done by one person,” he adds.  “The sharing of talents, skills and resources in these challenging times is a personal highlight.”  Life at the Lakes is supported by the Department of Canadian Heritage through the Building Communities Through Arts and Heritage, Local Festivals Program and the Investors Group.
 
@@ -42,9 +44,10 @@ Events include a wide range of interests:
 
 Anthony Flower House Museum, quilt show, vintage car show, corn boil, fund raising salmon dinner for the Mill Cove Nursing Home, guided nature walks with guest Jim Goltz, herb garden display, tour of organic lavender & hops farm, vineyard tours and wine tastings/sales, power paragliding displays, Brigitte’s world (action bird photographic display), display of old time photographs and interviews with town elders on times gone by, displays by the Canaan-Washademoak Watershed Association, displays and sales of local artisans and Richard Flynn’s Acacia Galleries opening for his spring paintings and more….
 
-[![Wendy Nielsen](assets/wendypic2-JzmvpJv2EYAR.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/wendypic2.jpg)
-
-Wendy Nielsen
+<figure>
+<img src="/2010/08/03/assets/wendypic2-JzmvpJv2EYAR.jpg" alt="Wendy Nielsen">
+<figcaption>Wendy Nielsen</figcaption>
+</figure>
 
 Live Musical entertainment:
 

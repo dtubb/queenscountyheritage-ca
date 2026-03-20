@@ -18,17 +18,19 @@ metadata:
 ---
 One of the most fascinating characters we discovered as part of our Loyalist research was grand old Jesse Jones.  As we’ve explored numerous times on this blog, oftentimes what we think about an object turns out to be completely untrue upon further investigation.  Museums often rely on the stories provided by donors and perhaps we’ve become too jaded recently to accept them at face value.
 
-[![box, c. 1780, Pennsylvania, wood with pegs, gift of Marjorie Green, 1974 (1974.488)](assets/1974-488-Zxpe7fVvwiUC.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/08/1974-488.jpg)
-
-box, c. 1780, Pennsylvania, wood with pegs, gift of Marjorie Green, 1974 (1974.488)
+<figure>
+<img src="/2011/08/30/assets/1974-488-Zxpe7fVvwiUC.jpg" alt="box, c. 1780, Pennsylvania, wood with pegs, gift of Marjorie Green, 1974 (1974.488)">
+<figcaption>box, c. 1780, Pennsylvania, wood with pegs, gift of Marjorie Green, 1974 (1974.488)</figcaption>
+</figure>
 
 So was the case with a wooden box donated in 1974 by Marjorie Golding Green.  The story given to us by Mrs. Green was that it belonged to Jesse Jones, a Bucks County, Pennsylvania Loyalist and that she was his great-granddaughter. Given our past history with donor information not quite adding up to the reality of historical fact, our collective eyebrows were raised on this story as well.  How could someone living in the 20th century be a great-granddaughter of someone born in the 18th century?  To us there seemed to be a generation or two missing.  And so began the quest to find Jesse Jones.
 
 First of all, our colleagues at the New Brunswick Museum authenticated the box as truly 18th century and in the Pennsylvania Shaker style.  The box is completely wooden, possibly maple (it is relatively heavy) with the oval bands, top and bottom pegged into place.  The side has a very interesting 3-point notch joint with ten securing pins. The greenish-gray finish is undoubtedly original to the piece as well.  So at least we knew the box itself was authentic.
 
-[![box detail showing joints](assets/jj-box-1-z5IXm6GhaqZJ.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/08/jj-box-1.jpg)
-
-box detail showing joints
+<figure>
+<img src="/2011/08/30/assets/jj-box-1-z5IXm6GhaqZJ.jpg" alt="box detail showing joints">
+<figcaption>box detail showing joints</figcaption>
+</figure>
 
 It didn’t take too long to shake Jesse out of the Jones family tree.  Jesse Jones was born in 1771, the son of Edward Jones (1743-1831) and Eleanor Davis.  According to family tradition, Eleanor Davis was an aunt of Jefferson Davis, President of the Confederacy during the American Civil War.  Edward Jones was from Bucks County, Pennsylvania and served with the Bucks County Volunteers during the American Revolution.  This group of Loyalists “Adherred to their Duty and Allegiance to the Best of Kings”, as it says in a 1786 petition for financial relief and compensation by some members, and fought in and around Philadelphia, the Patriot “capital”.  As a consequence of their loyalty, the volunteers were accused of treason and when the British evacuated Philadelphia in 1778, the Bucks County men went with them north to New York.
 

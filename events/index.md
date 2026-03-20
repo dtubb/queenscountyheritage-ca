@@ -42,6 +42,12 @@ September 28 — $25/person. Must be purchased in advance.
 
 November 23–24 — Festive treats and special decorations at Tilley House.
 
+### For the Birds
+
+![For the Birds Exhibition](/assets/img/Birds1.jpg)
+
+![Ghost Walk and Dessert Theatre](/assets/img/GWDT2014b.jpg)
+
 ---
 
 For more information, contact us at **(506) 488-2483** or [info@queenscountyheritage.com](mailto:info@queenscountyheritage.com).

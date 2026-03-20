@@ -16,17 +16,19 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/09/21/quilt-of-the-day-conclusion/
 ---
-[![Detail, Hibernia Students 1911](assets/2004-12-12-hsF1EybWjNGe.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/2004-12-12.jpg)
-
-Detail, Hibernia Students 1911
+<figure>
+<img src="/2010/09/21/assets/2004-12-12-hsF1EybWjNGe.jpg" alt="Detail, Hibernia Students 1911">
+<figcaption>Detail, Hibernia Students 1911</figcaption>
+</figure>
 
 The Stitch in Time exhibition officially closed on Sunday and is being de-installed today.  In honour of the closing, below is our last 2010 installment of the Quilt of the Day feature.
 
 This beautiful red and white signature quilt was made by Helen Beatrice Vallis about 1920.  The quilt features red embroidered animals and natural scenes along with a special block, pictured at right, that lists the students at Hibernia School in 1911.
 
-[![Signature quilt by Helen Beatrice Vallis](assets/2004-12-1-ghKEBHHHkAsL.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/2004-12-1.jpg)  
-
-Signature quilt by Helen Beatrice Vallis
+<figure>
+<img src="/2010/09/21/assets/2004-12-1-ghKEBHHHkAsL.jpg" alt="Signature quilt by Helen Beatrice Vallis">
+<figcaption>Signature quilt by Helen Beatrice Vallis</figcaption>
+</figure>
 
 Helen was born in New Jerusalem, 14 March 1895, the daughter of Edward D. Vallis and Pheobe A. Dunn. Helen was a teacher in Hibernia, Olinville, Hamilton Mountain and North Clones, 1911-1915 and married Harris (Harry) Harding Reid, 23 October 1918.  They had one daughter, Jean, who was born in Saint John.  The family soon relocated to Windsor, Nova Scotia, where Harry worked as a photographer.
 

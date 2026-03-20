@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2022/02/25/a-life-devoted-to-community-and-its-people/
 ---
-[![](assets/2011-2-7i9O7ZKF9cHM.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2022/02/2011-2.jpg)
-
-Marianne Grey Otty (1890-1963)
+<figure>
+<img src="/2022/02/25/assets/2011-2-7i9O7ZKF9cHM.jpg" alt="">
+<figcaption>Marianne Grey Otty (1890-1963)</figcaption>
+</figure>
 
 With the theme for this year’s provincial Heritage Week, _Discover Our Storytellers_ , we thought to celebrate not the famous Father of Confederation, or a prominent Loyalist, or well-known politician, but a person whose enormous contributions to our community are becoming  less well known over time:  Marianne Grey Otty. 
 

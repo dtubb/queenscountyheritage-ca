@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/11/28/cheryl-bogart-receives-life-membership/
 ---
-[![Purchased in honour of Cheryl Bogart for 25 years faithful service as Secretary to the Board of Directors](assets/2011-152-hw6D0JpN2wVr.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/11/2011-152.jpg)
-
-Purchased in honour of Cheryl Bogart, for 25 years faithful service as Secretary to the Board of Directors, 2011 © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2011/11/28/assets/2011-152-hw6D0JpN2wVr.jpg" alt="Purchased in honour of Cheryl Bogart for 25 years faithful service as Secretary to the Board of Directors">
+<figcaption>Purchased in honour of Cheryl Bogart, for 25 years faithful service as Secretary to the Board of Directors, 2011 © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 During Christmas in the Village 2011, Cheryl Bogart received a Life Membership to Queens County Heritage in honour of her twenty-five years of faithful service as Secretary to the Board of Directors.  In addition to the membership, the Board purchased a painting by Cheryl for the QCH fine art collection, the subject of which is a little porcelain doll from the collection.  Many thanks, Cheryl for all your work!
 
@@ -26,9 +27,10 @@ Citation:
 
 Cheryl Bogart served as the Secretary of Queens County Heritage for 25 years.  Cheryl has deep roots in our community as resident of Jemseg and as one of New Brunswick’s finest artistic talents.  She brings a unique perspective on arts and culture to our organization, carrying on the legacy of Anthony Flower and Abraham Wood, making Queens County a center of excellence for art and fine craft.
 
-[![President Bruce Thomson presents Cheryl Bogart with a QCH Life Membership](assets/315517_293928470640099_1239460-U0XTMWF62yfd.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/11/315517_293928470640099_123946040971677_933371_1137528572_n.jpg)
-
-President Bruce Thomson presents Cheryl Bogart with a QCH Life Membership
+<figure>
+<img src="/2011/11/28/assets/315517_293928470640099_1239460-U0XTMWF62yfd.jpg" alt="President Bruce Thomson presents Cheryl Bogart with a QCH Life Membership">
+<figcaption>President Bruce Thomson presents Cheryl Bogart with a QCH Life Membership</figcaption>
+</figure>
 
 As one of the founding board members in 1986, when the Queens County Historical Society took over the management of the Tilley House Museum, Cheryl diligently recorded the minutes of well over 200  meetings—in long-hand!  The stack of minute books are a stunningly detailed account of the history of our organization and make for fascinating reading.  Her abilities to capture the spirit of lengthy discussions and her sensitivity to rare challenges was greatly appreciated by former President Russell Bond and myself.  On more than one occasion, however, after a lively and energetic debate, the phrase, “after much discussion” appears and makes one wonder what _**really**_ happened!
 

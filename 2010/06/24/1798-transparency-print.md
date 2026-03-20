@@ -16,8 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/06/24/1798-transparency-print/
 ---
-[![Outside of a Castle by Edward Orme](assets/2009-37-MbU9i0iU5bp0.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/2009-37.jpg)
-
-Outside of a Castle by Edward Orme
+<figure>
+<img src="/2010/06/24/assets/2009-37-MbU9i0iU5bp0.jpg" alt="Outside of a Castle by Edward Orme">
+<figcaption>Outside of a Castle by Edward Orme</figcaption>
+</figure>
 
 This type of image is known as a transparency print.  It is dated June 1798 and is by Edward Orme, an English artist/printmaker.  Part of a collection of recently acquired Flower Family documents, the print was possibly brought from England by Anthony Flower in 1817.  Usually black and white to illustrate night scenes, coloured sections allow light to come through the paper and create a 3-dimensional effect.  While we haven’t found it yet, odds are Anthony Flower used this transparency print as a model for one of his paintings.

@@ -16,8 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/06/04/the-cost-of-a-bible-in-1887/
 ---
-[![Bible: Meeting House of the First Free Christian Baptist Church in Johnston, County of Queens, c. 1887](assets/1990-092-Z02GbHErBJPf.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/1990-092.jpg)
-
-Bible: Meeting House of the First Free Christian Baptist Church in Johnston, County of Queens, c. 1887. Gift of Clinton and Mary Lou Northrup, 1990
+<figure>
+<img src="/2010/06/04/assets/1990-092-Z02GbHErBJPf.jpg" alt="Bible: Meeting House of the First Free Christian Baptist Church in Johnston, County of Queens, c. 1887">
+<figcaption>Bible: Meeting House of the First Free Christian Baptist Church in Johnston, County of Queens, c. 1887. Gift of Clinton and Mary Lou Northrup, 1990</figcaption>
+</figure>
 
 Written on fly leaf:  This Bible is for the use of the Meeting House of the First Free Christian Baptist Church in Johnston, County of Queens, and bought June 1st, AD 1887 and cost one dollar and fifty cents.

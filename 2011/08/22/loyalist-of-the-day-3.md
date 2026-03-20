@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2011/08/22/loyalist-of-the-day-3/
 ---
-[![warming pan, c. 1750, English,  brass with mahogany, Gift of Ruby Slipp Braman, 1988 (1988.57)](assets/1988-57sm-60uEpVw6PlVb.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/08/1988-57sm.jpg)
-
-warming pan, c. 1750, English, brass with mahogany, Gift of Ruby Slipp Braman, 1988 (1988.57)
+<figure>
+<img src="/2011/08/22/assets/1988-57sm-60uEpVw6PlVb.jpg" alt="warming pan, c. 1750, English,  brass with mahogany, Gift of Ruby Slipp Braman, 1988 (1988.57)">
+<figcaption>warming pan, c. 1750, English, brass with mahogany, Gift of Ruby Slipp Braman, 1988 (1988.57)</figcaption>
+</figure>
 
 By 1783 thousands of Loyalists had congregated in the New York City region, the last British stronghold in the rebellious colonies.  Rather than face hostile neighbours, pledge allegiance to a state which they had fought against or return to ruined property, they chose to leave.  Some Loyalists returned “home” to England or sailed to other British colonies in the Caribbean.  Most, however, migrated to what remained of British North America, with many arriving in Nova Scotia which included present-day New Brunswick.  For the most part, the Loyalists were ordinary folk – small farmers, labourers, servants, skilled craftspeople and in some cases, slaves.  Some were prominent and wealthy, most were not.
 
@@ -27,9 +28,10 @@ The children of Elizabeth and Robert Merritt inter-married with other local Loya
 
 Gilbert (1765-1846) and Phoebe Merritt lived at Hampstead, near present day Queenstown, and had eleven children.  Their eldest son, Abraham (1797-1872) married first Ruth Peters and then Sally Hendry Vanwart, a widow, and had children with both women.  The warming pan then passed to Ruth Merritt, a daughter of the first marriage, who married George Clarke.  The pan then descended to Ruth Merritt Clarke’s daughter, Phebe Elizabeth Clark who married Reid Slipp; to their son, George Bayard Slipp who married Phebe Eveline Vanwart; and finally to their daughter, Ruby Elizabeth Slipp who married Reverend Randolph Braman, 28 September 1929.  Mrs. Braman, the 7th generation to own the warming pan, very kindly donated it to Queens County Heritage in 1988.
 
-[![Warming pan detail](assets/warming-pan-detail-wVNKEPWHodE9.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/08/warming-pan-detail.jpg)
-
-Warming pan detail
+<figure>
+<img src="/2011/08/22/assets/warming-pan-detail-wVNKEPWHodE9.jpg" alt="Warming pan detail">
+<figcaption>Warming pan detail</figcaption>
+</figure>
 
 Warming pans were used to warm beds prior to sleeping.  Hot coals from a fire would be placed inside the pan, the lid closed, and then holding the mahogany handle, the pan was run between the bed sheets to take out the winter chill.  While not unusual, warming pans were owned by people of some means and refinement and obviously, the more decoration, the more means.  The pan itself is lathe turned with the lathe marks clearly visible on the reverse.  The finely decorated lid demonstrates the work of a talented 18th century craftsperson and thus the status of Elizabeth Robinson at the time of her 1750 marriage.  And the fact that it was saved by the family and passed through seven generations also demonstrates its value.
 

@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/08/10/quilt-of-the-day-2/
 ---
-[![Sawtooth Quilt, 1903](assets/2010-19-pznMJYb1GoJJ.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/2010-19.jpg)
-
-Sawtooth Quilt, 1903
+<figure>
+<img src="/2010/08/10/assets/2010-19-pznMJYb1GoJJ.jpg" alt="Sawtooth Quilt, 1903">
+<figcaption>Sawtooth Quilt, 1903</figcaption>
+</figure>
 
 This child’s quilt was made by Mary A. Vanwart Gerow (13 January 1859 – 8 March 1931) for her son, George Stephen Gerow (October 1903 – 1 August 1957) in 1903.  Mary was the twin sister of Charlotte D. Vanwart and both were the daughters of Alfred G. Vanwart (c. 1826 – 6 January 1909) and Susannah C. Vanwart (c. 1828 – 10 January 1895), of Wickham Parish.
 

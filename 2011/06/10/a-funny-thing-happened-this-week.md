@@ -19,15 +19,17 @@ metadata:
 ---
 How is this for serendipity . . .
 
-[![New Brunswick Reader, First Primer, gift of Barbara Routledge, 2011](assets/2011-3-22-hPo3ZEVudQQ7.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/06/2011-3-22.jpg)
-
-New Brunswick Reader, First Primer, gift of Barbara Routledge, 2011
+<figure>
+<img src="/2011/06/10/assets/2011-3-22-hPo3ZEVudQQ7.jpg" alt="New Brunswick Reader, First Primer, gift of Barbara Routledge, 2011">
+<figcaption>New Brunswick Reader, First Primer, gift of Barbara Routledge, 2011</figcaption>
+</figure>
 
 On Tuesday, 7 June 2011 we received two gifts for the collection from Barb Routledge, Doaktown, New Brunswick.  One is a New Brunswick Reader, First Primer used by Mrs. Routledge’s mother, Cora Appleby, at the Hampstead School.  It is inscribed with Cora’s name and the date of September 1917.  Also included is the teacher’s name and all of the students, 28 in all.  A really valuable piece of Queens County heritage.  Cora was the daughter of Melbourne Appleby and Della Hamilton and worked as a stenographer at the time of her marriage to Charles Vernon Short, a granite polisher at the Quarries, 1 October 1932.  They lived at Hampstead, in a house that held the second telephone exchange.
 
-[![quilt, Double Irish Chain, gift of Barbara Routledge, 2011](assets/2011-3-11-IMNUTHnDkAG7.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/06/2011-3-11.jpg)
-
-quilt, Double Irish Chain, gift of Barbara Routledge, 2011
+<figure>
+<img src="/2011/06/10/assets/2011-3-11-IMNUTHnDkAG7.jpg" alt="quilt, Double Irish Chain, gift of Barbara Routledge, 2011">
+<figcaption>quilt, Double Irish Chain, gift of Barbara Routledge, 2011</figcaption>
+</figure>
 
 The other item was a red and white quilt in the Double Irish Chain pattern.  The quilt belonged to Alice Slipp Vanwart, the daughter of James Slipp (c. 1813-1877) and Martha Jones (1828 – 1910).  Alice was born 14 February 1870 and stayed at home with her mother after the death of her father in the late 1870s.  A year after her mother’s death in 1910, Alice Slipp married John Edward Vanwart (1859-1950), a carpenter from Evandale and the son of John O. and Phebe Vanwart of the Vanwart Hotel (now the Evandale Resort).  Since Alice and John married rather late in life, they had no children and lived in a large house in the village of Hampstead that stood until the 1980s when it burned.  John Vanwart died in 1950 and the widowed Alice went to live with and be cared for by a trusted friend and neighbour, Cora Appleby Short.  Upon Alice’s death in 1951, her house and its contents were bequeathed to Cora.  The quilt then descended through Cora’s family to our donor, Mrs. Routledge.
 

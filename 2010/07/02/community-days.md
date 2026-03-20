@@ -15,6 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/02/community-days/
 ---
-[![](assets/opening2freddonnelly-t5ZsyjhPOXka.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/opening2freddonnelly.jpg)It is now July, the time to get married it seems as we go back all this month to a great many marriage certificates! The museum giftshop is opening tomorrow for Cambridge-Narrows Community Day. The shop will be selling a wide variety of things: books, clothing, pottery, jewelry, woodworking, and more. We’re fortunate that many local craftspeople have agreed to have some of their work for sale here as well. Tomorrow will be a busy and exciting day!
+<figure>
+<img src="/2010/07/02/assets/opening2freddonnelly-t5ZsyjhPOXka.jpg" alt="">
+</figure>
+
+It is now July, the time to get married it seems as we go back all this month to a great many marriage certificates! The museum giftshop is opening tomorrow for Cambridge-Narrows Community Day. The shop will be selling a wide variety of things: books, clothing, pottery, jewelry, woodworking, and more. We’re fortunate that many local craftspeople have agreed to have some of their work for sale here as well. Tomorrow will be a busy and exciting day!
 
 On the agricultural front, we have completely finished planting. As of today, we counted 60 healthy green bean plants, 20 pea plants, and too many turnip and cabbage plants to count. Also, as an experiment, we have planted 3 varieties of heritage beans. These are varieties that were actually used by settlers in the approximate area (one variety is from Maine, one from Quebec, and one from the Acadian coast of NB). The garden is thriving thanks to the great weather we’ve had; every day new plants are popping up.

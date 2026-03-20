@@ -16,9 +16,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/16/miss-charlotte-bell/
 ---
-[![Miss Charlotte Bell, 6 July 1820](assets/1975-9-11-XyNEh0NfspR8.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/1975-9-11.jpg)
-
-Miss Charlotte Bell, 6 July 1820 © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2010/07/16/assets/1975-9-11-XyNEh0NfspR8.jpg" alt="Miss Charlotte Bell, 6 July 1820">
+<figcaption>Miss Charlotte Bell, 6 July 1820 © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 From 190 years ago a little piece of art we call Miss Charlotte Bell by noted Canadian folk artist Thomas MacDonald.  Painted 6 July 1820, the scene is a young girl seated with an open book on her lap, brown candlestand with 3 legs to her left and a window to her right.  Also note the wainscoting and the fancy floor design – very hip for 1820.  On the little table is a letter and an ink well, indicating that Miss Bell knew how to read and write – a skill that we take for granted today, but not as common as we think in the early 19th century.
 

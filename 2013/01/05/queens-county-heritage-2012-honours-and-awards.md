@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2013/01/05/queens-county-heritage-2012-honours-and-awards/
 ---
-[![Bruce Thomson presents the President's Award to Shawna Quinn](assets/dscn4559-gl8qFjzJ88YB.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/dscn4559.jpg)
-
-Bruce Thomson presents the President’s Award to Shawna Quinn
+<figure>
+<img src="/2013/01/05/assets/dscn4559-gl8qFjzJ88YB.jpg" alt="Bruce Thomson presents the President's Award to Shawna Quinn">
+<figcaption>Bruce Thomson presents the President’s Award to Shawna Quinn</figcaption>
+</figure>
 
 Queens County Heritage is very pleased to announce the recipients of the 2012 Honours and Awards which were given out at a Christmas Reception on Friday, 23 November in advance of Christmas in the Village.  The reception is a member and friends event to preview the Tilley House decorations, share some good cheer and thank the many people who support Queens County Heritage.  The awards are presented to individuals, groups or organizations that have made a significant contribution to the preservation, collection and interpretation of Queens County heritage and culture.  In his welcome and opening remarks, President Bruce Thomson noted that so many people help to make Queens County Heritage work on a daily basis and these awards are recognition of the army of people who make such outstanding contributions.  On hand to present the awards in addition to Thomson were Vice-Presidents Jill Merritt-Coy, Mary Anne Chrisjohn, Lynn Mills, Gerald Breau, and Executive Director Susan Shalala.
 
@@ -26,17 +27,19 @@ The award for Public Programming was given to Linda Nicholson-Dempsey and the Ec
 
 Gillian Christie-Noble, Oromocto Post-Gazette received the Communication and Public Awareness award for her unfailing coverage of our events.  Whether an exhibition opening, funding announcement or a fun event, Gillian is on site with a recorder and camera to capture our activities and make our region aware of the many things we do.
 
-[![Eco-Kids of the Cambridge-Narrows School](assets/awards2012-4-I27vrbeZqClf.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/awards2012-4.jpg)
-
-Eco-Kids of the Cambridge-Narrows School
+<figure>
+<img src="/2013/01/05/assets/awards2012-4-I27vrbeZqClf.jpg" alt="Eco-Kids of the Cambridge-Narrows School">
+<figcaption>Eco-Kids of the Cambridge-Narrows School</figcaption>
+</figure>
 
 The award for Sustainability and Development was given to Milton D’Aoust for his volunteer services as groundskeeper – which made for a savings of over $4000 to our budget.  Lawns, signs, plumbing and furniture moving are just a few of the tasks that kept Milton busy over the summer.  Is it generosity or wanting to be near his sweetie?  We’re not sure but we appreciate the work no matter what the motivation!
 
 INK Graphic Design, Saint John, was recognized for several years of work creating the interpretive panels, labels, posters and other promotional materials for Queens County Heritage with the Preservation and Interpretation Award.  Their beautiful work has greatly enhanced our exhibitions over the years and made for many memorable visitor experiences.
 
-[![Her Majesty, The Queen](assets/queen-pic6x7jpg_1338993447536_-1rDcdor5abQG.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/queen-pic6x7jpg_1338993447536_engsm.jpg)
-
-Her Majesty, The Queen
+<figure>
+<img src="/2013/01/05/assets/queen-pic6x7jpg_1338993447536_-1rDcdor5abQG.jpg" alt="Her Majesty, The Queen">
+<figcaption>Her Majesty, The Queen</figcaption>
+</figure>
 
 Susan Shalala presented the Director’s Award to MLA Ross Wetmore for his support and invaluable assistance since becoming our provincial member.  It is exciting and gratifying to have a partner in the community like Ross who recognizes our work and is always looking out for our best interests and opportunities.  Not to be outdone, Ross then presented a Diamond Jubilee photographic portrait of The Queen to Queens County Heritage which will be placed at the Court House.
 

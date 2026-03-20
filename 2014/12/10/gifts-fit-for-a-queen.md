@@ -23,9 +23,10 @@ Two Handwoven Motor Rugs To Be Presented By Premier
 
 By Marianne Grey Otty
 
-[![RCAF Tartan detail from the replica motor rug, 1951-1952](assets/2014-10-13-re2ygP7ziEuD.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2014/12/2014-10-13.jpg)
-
-RCAF Tartan detail from the replica motor rug, 1951-1952
+<figure>
+<img src="/2014/12/10/assets/2014-10-13-re2ygP7ziEuD.jpg" alt="RCAF Tartan detail from the replica motor rug, 1951-1952">
+<figcaption>RCAF Tartan detail from the replica motor rug, 1951-1952</figcaption>
+</figure>
 
 Gagetown, Oct. 23 – (Special)- The glancing shuttle of history wove a golden thread into the traditions of this old Loyalist-founded village of Gagetown today. This was the day on which The Loomcrofters put their last stitch into a pair of motor rugs, handwoven for England’s future Queen, Princess Elizabeth and her Consort, the Duke of Edinburgh which will be presented by Premier J.B. McNair at Fredericton Nov. 6.
 
@@ -43,9 +44,10 @@ First to be done were the azure blue linings of finest wool. To weave the provin
 
 Coat of Arms Used
 
-[![Design process with sample of RCAF tartan and coat of arms](assets/img_00001479small-e7CMIdGmALzc.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2014/12/img_00001479small.jpg)
-
-Design process with sample of RCAF tartan and coat of arms
+<figure>
+<img src="/2014/12/10/assets/img_00001479small-e7CMIdGmALzc.jpg" alt="Design process with sample of RCAF tartan and coat of arms">
+<figcaption>Design process with sample of RCAF tartan and coat of arms</figcaption>
+</figure>
 
 To ensure absolute accuracy, the provincial coat of arms, which is kept in the vaults of the Legislative Buildings in Fredericton, was placed in the hands of the Loomcrofters for their use. An enlarged photograph was made of this, with the Royal crown placed above the coat of arms. The photograph was then traced on thin paper, to give an outline of the whole in the required size, 20 inches in depth from the top of the crown to the lower tip of the shield.
 
@@ -53,9 +55,10 @@ From the tracing, (handwritten note: Miss L. did this.) an enlarged chart was ma
 
 After weaving the azure lining up to within 12 1-2 inches of the centre, the weave was changed to a double twill, and the difficult task of incorporating the coat of arms into the cloth was started. This part was made extraordinarily difficult because the pattern had to be put in from the back of the web. What the finished work was going to be like could only be ascertained by dividing the threads of the warp and holding a hand mirror underneath. However, when the web was removed from the loom not an error was found.
 
-[![Replica motor rug, 1951-1952](assets/2014-10-11-wYQIvfUqS32E.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2014/12/2014-10-11.jpg)
-
-Replica motor rug, 1951-1952
+<figure>
+<img src="/2014/12/10/assets/2014-10-11-wYQIvfUqS32E.jpg" alt="Replica motor rug, 1951-1952">
+<figcaption>Replica motor rug, 1951-1952</figcaption>
+</figure>
 
 To add further to the difficulty of the work, the lengthwise of the coat of arms was placed across the centre of the rugs so that the crown would be upright when the rugs were laid across the Royal knees.
 
@@ -73,9 +76,10 @@ There are 14 shades in the coats of arms—three of green, for the sea; pearl gr
 
 The completed rugs, seven feet long and 40 inches wide, are finished with a deep, thick fringe, made by knotting the fringe from the tartan with that of the azure lining.
 
-[![The presentation to Princess Elizabeth, November 1951](assets/img_00001176sm-yMw7wn3zfhMp.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2014/12/img_00001176sm.jpg)
-
-The presentation to Princess Elizabeth, November 1951, with Miss Jenkins and Miss Inch
+<figure>
+<img src="/2014/12/10/assets/img_00001176sm-yMw7wn3zfhMp.jpg" alt="The presentation to Princess Elizabeth, November 1951">
+<figcaption>The presentation to Princess Elizabeth, November 1951, with Miss Jenkins and Miss Inch</figcaption>
+</figure>
 
 It was early in October, 1944, that Princess Alice and the Earl of Athlone, then governor-general of Canada, visited the Loomcrofters, and expressed delight in the quality and beauty of the handicrafts they saw there. Among the things they ordered was a tartan for Princess Margaret Rose. It was from a suggestion made by Princess Alice that the idea of the new and distinctive R.C.A.F tartan (handwritten note: in car rugs) was evolved. This tartan, registered in Edinburgh, became the official tartan of the R.C.A.F and was first used by Pipe Band No. 9, at Centralia, Ont.
 

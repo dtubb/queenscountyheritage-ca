@@ -17,9 +17,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2013/01/15/art-under-the-influence-william-west/
 ---
-![Honourable William John West (1892-1985), painting: West Bros. Sawmill, Coles Island, Queens Co. 1897-1927, 1951, oil on panel, gift of the Honourable and Mrs. William John West, 1972 (1972.473)](assets/17-7994wISi4lCr.jpg)
-
-Honourable William John West (1892-1985) painting: West Bros. Sawmill, Coles Island, Queens Co. 1897-1927, 1951 oil on panel Gift of the Honourable and Mrs. William John West, 1972 (1972.473) © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2013/01/15/assets/17-7994wISi4lCr.jpg" alt="Honourable William John West (1892-1985), painting: West Bros. Sawmill, Coles Island, Queens Co. 1897-1927, 1951, oil on panel, gift of the Honourable and Mrs. William John West, 1972 (1972.473)">
+<figcaption>Honourable William John West (1892-1985) painting: West Bros. Sawmill, Coles Island, Queens Co. 1897-1927, 1951 oil on panel Gift of the Honourable and Mrs. William John West, 1972 (1972.473) © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 The Honourable William John West (1892-1985) is better known as a provincial Minister of Justice and provincial court judge, but he is also an author and artist.  His _West Brothers Sawmill at Coles Island_ quickly became one of the highlights of _Art Under the Influence_.  Some were surprised that such a professionally accomplished gentleman had an artistic side while others were intrigued by the painting itself, but perhaps most importantly, the work stimulated so many memories of those who remembered the mill or had heard about it.
 

@@ -15,8 +15,20 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/23/marriage/
 ---
-[![](assets/2009-32-571-eK7wAF1vQtQ9.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2009-32-571.jpg)This date in Queens County History we have three marriage certificates in one day! First we have Reubin Fox to Janet Ferguson, 23 July 1834.
+<figure>
+<img src="/2010/07/23/assets/2009-32-571-eK7wAF1vQtQ9.jpg" alt="">
+</figure>
 
-[![](assets/2009-32-201-L031xZmJ5DBV.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2009-32-201.jpg)Second, William Parks to Harriet Knight, 23 July 1835.
+This date in Queens County History we have three marriage certificates in one day! First we have Reubin Fox to Janet Ferguson, 23 July 1834.
 
-[![](assets/2009-32-1031-xbBIWYAamlSF.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2009-32-1031.jpg)And last, James Mills to Catharine Nelson, 23 July 1836 all handwritten!   A very popular day.
+<figure>
+<img src="/2010/07/23/assets/2009-32-201-L031xZmJ5DBV.jpg" alt="">
+</figure>
+
+Second, William Parks to Harriet Knight, 23 July 1835.
+
+<figure>
+<img src="/2010/07/23/assets/2009-32-1031-xbBIWYAamlSF.jpg" alt="">
+</figure>
+
+And last, James Mills to Catharine Nelson, 23 July 1836 all handwritten!   A very popular day.

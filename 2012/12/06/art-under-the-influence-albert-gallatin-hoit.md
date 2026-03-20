@@ -16,13 +16,16 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2012/12/06/art-under-the-influence-albert-gallatin-hoit/
 ---
-[![Albert Gallatin Hoit (1809-1856)](assets/1891_aghoit_boston-U1wkfK1IH9xD.jpg)](https://queenscountyheritage.wordpress.com/2012/12/06/art-under-the-influence-albert-gallatin-hoit/1891_aghoit_boston/)
-
-Albert Gallatin Hoit (1809-1856)
+<figure>
+<img src="/2012/12/06/assets/1891_aghoit_boston-U1wkfK1IH9xD.jpg" alt="Albert Gallatin Hoit (1809-1856)">
+<figcaption>Albert Gallatin Hoit (1809-1856)</figcaption>
+</figure>
 
 Albert Gallatin Hoit was born in Sandwich, New Hampshire in 1809.  Largely self-taught, he appears to have been painting at a very young age.  Following his graduation from Dartmouth College in 1829, Hoit worked in Maine charging between $30-50 per head ($1200 in 2012).  In the 1840s he set up a studio in Boston, exhibited regularly at the Boston Athenaeum and was a founder of the Boston Art Association.  One of the leading portraitists of his day, notable clients included presidents and statesmen in both the United States and Canada, including President William Henry Harrison and Secretary of State Daniel Webster.  His works are now in the collections of the National Gallery of Canada, the New Brunswick Museum, Harvard, the Smithsonian, the US National Portrait Gallery and several other museums and galleries in the United States.  Hoit died in Boston at the age of 47 in 1856.
 
-[![Albert Gallatin Hoit (1809-1856), painting: Harriet Millidge Johnston, c. 1840, oil on canvas, gift of Marion Logie, 1993 (1993.12)](assets/1993-123-XhnhSQebPQ51.jpg)](https://queenscountyheritage.wordpress.com/2012/12/06/art-under-the-influence-albert-gallatin-hoit/1993-123/)
+<figure>
+<img src="/2012/12/06/assets/1993-123-XhnhSQebPQ51.jpg" alt="Albert Gallatin Hoit (1809-1856), painting: Harriet Millidge Johnston, c. 1840, oil on canvas, gift of Marion Logie, 1993 (1993.12)">
+</figure>
 
 Albert Gallatin Hoit (1809-1856)  
 painting: Harriet Millidge Johnston, c. 1840  

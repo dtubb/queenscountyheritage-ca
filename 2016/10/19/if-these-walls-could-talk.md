@@ -18,15 +18,17 @@ metadata:
 ---
 Even though the weather still feels like late summer, the spirits of Queens County are still lurking around. With the addition of the Loomcrofters Studio to the grounds of the Tilley House and the developing heritage hub at that end of Front Street, some ghosts connected to the buildings between the Tilley House and Court House are some of the most interesting characters.
 
-[![Hotel Dingee advertisment](assets/img_00002556-YgEayYV747xn.jpg)](https://queenscountyheritage.wordpress.com/2016/10/19/if-these-walls-could-talk/img_00002556/)
-
-_Hotel Dingee advertisment_
+<figure>
+<img src="/2016/10/19/assets/img_00002556-YgEayYV747xn.jpg" alt="Hotel Dingee advertisment">
+<figcaption>_Hotel Dingee advertisment_</figcaption>
+</figure>
 
 While the birthplace of Father of Confederation Samuel Leonard Tilley carries his family name to this day, did you know that after the Tilleys sold the house, it was used as a hotel? About 1884 the Simpson family converted the Tilley House into a hotel and then ten years later, sold the property to farmer William Black Dingee, who operated the “Hotel Dingee” or “Dingee Hotel”. It was during the hotel period that the rather plain looking Tilley House was gussied up with the addition of the long front veranda, the front dormer windows and also the addition of a long wing at the back (now replaced with a modern ell) that held several hotel rooms. We wonder if hotelier William Dingee made an appearance, which name would he prefer. One can guess.
 
-[![Michelle Daigle as Annie Blanche Babbit Bulyea in 2015](assets/annie-1B6bffOPvci0.jpg)](https://queenscountyheritage.wordpress.com/2016/10/19/if-these-walls-could-talk/annie/)
-
-_Michelle Daigle as Annie Blanche Babbit Bulyea in 2015_
+<figure>
+<img src="/2016/10/19/assets/annie-1B6bffOPvci0.jpg" alt="Michelle Daigle as Annie Blanche Babbit Bulyea in 2015">
+<figcaption>_Michelle Daigle as Annie Blanche Babbit Bulyea in 2015_</figcaption>
+</figure>
 
 A glimpse has also been seen of Annie Blanche Babbit, a visitor from the West and the daughter of Robert Thorne Babbit, the long-time registrar of wills and deeds for Queens County in the late 19th century.  Mr. RT Babbit worked out of the one storey brick building on Front Street which was built in 1847.  Did you know that Sir Leonard Tilley isn’t the only Lieutenant Governor to come from Queens County? In 1885 Annie Blanche married George Hedley Vicars Bulyea, also from Gagetown, and the couple headed westward to what is now Saskatchewan. A teacher by profession, GHV Bulyea entered politics in the 1890s and as a reward for his work in creating the province of Alberta, he was appointed its first Lieutenant Governor in 1905. The Honourable Mrs. Bulyea has been seen out on a walk in search of her father, to whom she wishes to extend an invitation to her husband’s investiture.  Look for the big hat… and big personality!
 
@@ -34,9 +36,10 @@ Have you ever gotten up from a nap and then gotten lost? This happens to Loyalis
 
 Wouldn’t it be nice if your reputation was so impressive that your friends would get together to purchase a colossal tombstone in your honour? That’s what happened to Samuel Hewlett Gilbert. Gilbert was a prominent MLA and is responsible for the construction of the canal at the head of Gagetown Creek. He was also the Grand Master of the New Brunswick Orange Lodge and when he died in 1864, his loyal NB Orange companions erected a beautiful white tombstone in his honour.  When the Gagetown Grammar School moved into a new building in 1870 (the present day Legion), the little one roomed schoolhouse became the local Orange Lodge Hall.
 
-[![Mary Kingsley Tibbets, first woman graduate of the University of New Brunswick, was the first female principal of the Gagetown Grammar School from 1890 until 1894](assets/477px-mary_k_tibbits-6qDzNV4ZltDd.jpg)](https://queenscountyheritage.wordpress.com/2016/10/19/if-these-walls-could-talk/477px-mary_k_tibbits/)
-
-_Mary Kingsley Tibbets, first woman graduate of the University of New Brunswick, was the first female principal of the Gagetown Grammar School from 1890 until 1894_
+<figure>
+<img src="/2016/10/19/assets/477px-mary_k_tibbits-6qDzNV4ZltDd.jpg" alt="Mary Kingsley Tibbets, first woman graduate of the University of New Brunswick, was the first female principal of the Gagetown Grammar School from 1890 until 1894">
+<figcaption>_Mary Kingsley Tibbets, first woman graduate of the University of New Brunswick, was the first female principal of the Gagetown Grammar School from 1890 until 1894_</figcaption>
+</figure>
 
 Last but not least, did you know that the first school in New Brunswick to have a woman as principal was in Gagetown? Mary Kingsley Tibbets, born in Nova Scotia and the first woman graduate of the University of New Brunswick, was the first female principal of the Gagetown Grammar School (present day Legion) from 1890 until 1894. Miss Tibbets moved on to Boston and became head of the English Department of the Hyde Park High School. In 1939 she received an honourary doctorate on the 50th anniversary of her UNB graduation. Despite a very busy schedule as the school year gets underway, Miss Tibbets often visits the site of her first classroom experiences, the old Gagetown Grammar School.
 

@@ -18,9 +18,10 @@ metadata:
 ---
 In May we acquired a c. 1829 watercolour portrait of Gagetown Loyalist, Daniel Babbit, aged 85, painted by noted Canadian folk artist Thomas MacDonald.  The portrait had been held by Babbit descendants for several generations.
 
-[![Mr. Daniel Babbit, Aged 85 Years](assets/2010-12-fBprzP6e01Ny.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/2010-12.jpg)
-
-Mr. Daniel Babbit, Aged 85 Years © 2019 All Rights Reserved Queens County Heritage
+<figure>
+<img src="/2010/06/08/assets/2010-12-fBprzP6e01Ny.jpg" alt="Mr. Daniel Babbit, Aged 85 Years">
+<figcaption>Mr. Daniel Babbit, Aged 85 Years © 2019 All Rights Reserved Queens County Heritage</figcaption>
+</figure>
 
 Daniel Babbit was born about 1744 in New Milford, Connecticut, the son of Elkanah and Obedience Babbit.   At the time of the Revolution he was living at Fredericksburg, Dutchess County, New York, and married to Mary Close, a sister of Lieut. Close of the American Army.  On 16 July 1779, Babbit entered the British lines at Kings Bridge and during the war served as a farrier on Long Island.  At the close of the war he, like thousands of other Loyalists, migrated to the St. John River in the summer of 1783.  That fall, he removed his wife and five children to the Gagetown area.  Within three years he had built a house and by the 1790s he was a leading member in the Anglican Church and the wider community, working as a blacksmith and farmer and welcoming several more children.  He was a strong churchman who served for forty years as warden of the parish church and donated the lot on which St. John’s Church was built in 1790. His first wife died in July 1795 and by 1798 he had married Rhoda Annis Cronk, with whom he had several more children.  Daniel Babbit died in July 1830.  His death notice in the Saint John City Gazette gives his age at 87 while the burial record of St. John’s Anglican Church states age 86.  Research is currently underway to update his biography and confirm his date of birth and other relevant details of his life.
 

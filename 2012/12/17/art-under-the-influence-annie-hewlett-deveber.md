@@ -16,7 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2012/12/17/art-under-the-influence-annie-hewlett-deveber/
 ---
-[![attributed to Annie Hewlett Deveber (1855-1927), painting: Ferns, c. 1900, watercolour on paper, gift of Dr. James K. Chapman, 1988 (1988.60)](assets/12-awbEJgj8Dn6i.jpg)](https://queenscountyheritage.wordpress.com/2012/12/17/art-under-the-influence-annie-hewlett-deveber/attachment/12/)
+<figure>
+<img src="/2012/12/17/assets/12-awbEJgj8Dn6i.jpg" alt="attributed to Annie Hewlett Deveber (1855-1927), painting: Ferns, c. 1900, watercolour on paper, gift of Dr. James K. Chapman, 1988 (1988.60)">
+</figure>
 
 attributed to Annie Hewlett Deveber (1855-1927)  
 painting: Ferns, c. 1900  
@@ -25,7 +27,9 @@ Gift of Dr. James K. Chapman, 1988 (1988.60) © 2019 All Rights Reserved Queens 
 
 With the likes of Abraham Wood and Anthony Flower working as artists in Queens County, it is little wonder that an interest in fine art carried through to subsequent generations.  Annie Hewlett Deveber (1855-1927), Gagetown was clearly inspired by the works of these men with her copies of their work and her own still lifes of leaves and ferns.  Working in watercolour, her ability to capture the fine details of an object in front of her is exceptional.  The still lifes and her ceramic paintings are certainly her forte with landscapes presenting more of a challenge for her.  In our collection is a landscape of the Otty homestead in Kings County which is a copy of an Abraham Wood painting in the collection of the New Brunswick Museum.  In comparing the works side by side, one can appreciate both the talent of Mrs. Deveber but also the superior skill of Reverend Wood.  The Deveber work is a very good copy and it is clear she was learning as she worked, however a naivety appear in her work with awkward details in elements such as stones and the nuances of sky.  For _Art Under the Influence_, the painting of _Ferns, c. 1900_ was exhibited and in turn inspired a work of jewellery by Gagetown artisan, Jean Fraser.
 
-[![attributed to Annie Hewlett Deveber (1855-1927), painting: Maple Leaves, c. 1900, watercolour on paper, gift of Adrena M. Paisley Raven, 1976 (1976.75.7)](assets/11-xCGuiwRqhwQF.jpg)](https://queenscountyheritage.wordpress.com/2012/12/17/art-under-the-influence-annie-hewlett-deveber/attachment/11/)
+<figure>
+<img src="/2012/12/17/assets/11-xCGuiwRqhwQF.jpg" alt="attributed to Annie Hewlett Deveber (1855-1927), painting: Maple Leaves, c. 1900, watercolour on paper, gift of Adrena M. Paisley Raven, 1976 (1976.75.7)">
+</figure>
 
 attributed to Annie Hewlett Deveber (1855-1927)  
 painting: Maple Leaves, c. 1900  
@@ -36,7 +40,9 @@ Annie Hewlett Deveber  was the wife Gabriel Deveber IV (1854-1934), the son of 
 
 [The Devebers](https://queenscountyheritage.wordpress.com/2011/10/03/loyalist-of-the-day-the-devebers/ "The Devebers") lived in the magnificent gothic house in Gagetown,  built 1852-1854 by Lorenzo Langen, called Claremont.  The house is based upon one of Andrew Jackson Downing’s plans for Victorian cottages and houses and is one of the finest buildings along the St. John River.  The family itself includes several prominent Loyalists and early leaders of Gagetown and Queens County.  Gabriel IV’s grandfather was Nathaniel Deveber (1785-1877), the High Sheriff of Queens County for decades.
 
-[![Annie Hewlett Deveber (1855-1927), Christmas Greetings, 20 December 1884, gift of M. Patricia Jenkins, 1974 (1975.485)](assets/1974-485-z9yHGaXFNfXD.jpg)](https://queenscountyheritage.wordpress.com/2010/12/20/christmas-greetings/1974-485/)
+<figure>
+<img src="/2012/12/17/assets/1974-485-z9yHGaXFNfXD.jpg" alt="Annie Hewlett Deveber (1855-1927), Christmas Greetings, 20 December 1884, gift of M. Patricia Jenkins, 1974 (1975.485)">
+</figure>
 
 Annie Hewlett Deveber (1855-1927)  
 Christmas Greetings, 20 December 1884  

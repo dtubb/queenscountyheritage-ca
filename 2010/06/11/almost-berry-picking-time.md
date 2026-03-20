@@ -16,8 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/06/11/almost-berry-picking-time/
 ---
-[![Picking Berries near Enniskillen, New Brunswick, 1910](assets/2005-124-3-30YTI8emcILv.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/2005-124-3.jpg)
-
-Picking Berries near Enniskillen, New Brunswick, 1910
+<figure>
+<img src="/2010/06/11/assets/2005-124-3-30YTI8emcILv.jpg" alt="Picking Berries near Enniskillen, New Brunswick, 1910">
+<figcaption>Picking Berries near Enniskillen, New Brunswick, 1910</figcaption>
+</figure>
 
 It’s almost berry picking time in Queens County.  As children, some of us loved the activity and some of us hated it.  The girls in this photo from a century ago look like they are having some fun.  The fancy basket, Aboriginal made, probably contains a picnic lunch and the octagonal berry box is is a heritage classic.  Anyone know why berry boxes were shaped this way in the beginning?  Why did the design change?

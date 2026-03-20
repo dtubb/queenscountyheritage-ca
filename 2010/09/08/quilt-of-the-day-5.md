@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/09/08/quilt-of-the-day-5/
 ---
-[![Block pattern quilt by Ethel Hawkshaw Armstrong](assets/2005-9-1-dQiSZuQQkI6u.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/09/2005-9-1.jpg)
-
-Block pattern quilt by Ethel Hawkshaw Armstrong
+<figure>
+<img src="/2010/09/08/assets/2005-9-1-dQiSZuQQkI6u.jpg" alt="Block pattern quilt by Ethel Hawkshaw Armstrong">
+<figcaption>Block pattern quilt by Ethel Hawkshaw Armstrong</figcaption>
+</figure>
 
 This everyday quilt was made by Ethel Blanch Hawkshaw Armstrong, c. 1920.  Ethel was born 2 December 1883, at Summer Hill, Queens County, the daughter of Robert Hawkshaw and Rebecca Ann McCorkle.  She married Amos Malcolm Armstrong (1880-1963), 23 June 1909, and subsequently had three children:
 

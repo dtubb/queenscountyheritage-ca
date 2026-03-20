@@ -15,8 +15,9 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/06/11/a-river-cruise/
 ---
-[![Bridges Point, Sheffield, Sunbury County, New Brunswick](assets/2005-111-10a-hmGIodVVdShw.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/2005-111-10a.jpg)
-
-Bridges Point, Sheffield, Sunbury County, New Brunswick
+<figure>
+<img src="/2010/06/11/assets/2005-111-10a-hmGIodVVdShw.jpg" alt="Bridges Point, Sheffield, Sunbury County, New Brunswick">
+<figcaption>Bridges Point, Sheffield, Sunbury County, New Brunswick</figcaption>
+</figure>
 
 Looks like a lovely weekend for a river cruise.  This image is a c. 1910 postcard of Bridges Point, Sheffield – not Queens County but Sunbury County.  However we like to be a good neighbour!

@@ -19,7 +19,9 @@ metadata:
 ---
 The tradition of finding inspiration in our people and places continued into the 20th century with river scenes by Morris Allaire Scovil (1889-1968).  Born in Gagetown on 4 July 1889, Morris Allaire Scovil was the son of Morris Scovil and Harriet DuVernet.  He grew up at “Meadowlands” in Lower Jemseg – the farm at the ferry landing on the Jemseg side.  Upon his mother’s death in 1903, his father’s sister, noted nurse, editor and author Elizabeth Robinson Scovil returned to the farm to look after Morris and his siblings.  He attended school in Gagetown and went on to study at the Nova Scotia Agricultural College in Truro, Nova Scotia.  On 30 March 1915 he enlisted with the 6th Canadian Mounted Rifles and was in the second battle at Ypres.  His attestation papers describe him as 5 ft 8 inches tall with light brown hair and blue eyes and noted previous military service as five years with the 28th New Brunswick Dragoons.  He was captured and spent time in Germany and Holland as a prisoner of war.  He returned to Canada and on 17 March 1920 married Mary Madeleine Bliss, daughter of Gerald Courtenaye Wentworth Bliss and Frances R. Crane, in Amherst, Nova Scotia.
 
-[![Morris Allaire Scovil (1889-1968), painting: Victoria Arriving at a Wharf, c. 1964, oil on panel, gift of Mrs. R.K. Nevers, 1974 (1974.497.1)](assets/18-PbWiseyvrcHf.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/18.jpg)
+<figure>
+<img src="/2013/01/10/assets/18-PbWiseyvrcHf.jpg" alt="Morris Allaire Scovil (1889-1968), painting: Victoria Arriving at a Wharf, c. 1964, oil on panel, gift of Mrs. R.K. Nevers, 1974 (1974.497.1)">
+</figure>
 
 Morris Allaire Scovil (1889-1968)  
 painting: Victoria Arriving at a Wharf, c. 1964  

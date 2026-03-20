@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/08/30/quilt-of-the-day-4/
 ---
-[![Machum Quilt, 1900-1920](assets/1975-46-1-KNNRHfqbG1SE.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/1975-46-1.jpg)
-
-Machum Quilt, 1900-1920
+<figure>
+<img src="/2010/08/30/assets/1975-46-1-KNNRHfqbG1SE.jpg" alt="Machum Quilt, 1900-1920">
+<figcaption>Machum Quilt, 1900-1920</figcaption>
+</figure>
 
 This fun quilt was given to Queens County Heritage in 1975 by Rilla Machum (1902-1989), Fredericton.  Miss Machum was the daughter of George Eber Machum (1 May 1865 -5 February 1947) and Alice Gertrude Hamilton (14 January 1867 – 22 March 1945), New Jerusalem, and a member of the extensive Alexander Machum family of New Jerusalem.  Educated at the Pollyhurst School, Miss Machum worked in Toronto for a time, and later worked in Fredericton as a seamstress.  She inherited her childhood home in 1947 upon the death of her father; the property was part of the 1952 Expropriation to make way for CFB Gagetown.  In 1975 Miss Machum also donated a blue and white, handwoven coverlet made by Amelia Jane Stockford, Hibernia.
 

@@ -16,15 +16,17 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2011/09/23/loyalist-of-the-day-thomas-thorne-family/
 ---
-[![Family record: Thomas Thorn Family, 1830-1840, graphite, ink and watercolour on wove paper lined with newsprint, gift of Richard Thorne, 2003 (2003.2)](assets/2003-2-K0RVyw63Cv1i.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/09/2003-2.jpg)
-
-Family record: Thomas Thorn Family, 1830-1840, graphite, ink and watercolour on wove paper lined with newsprint, gift of Richard Thorne, 2003 (2003.2)
+<figure>
+<img src="/2011/09/23/assets/2003-2-K0RVyw63Cv1i.jpg" alt="Family record: Thomas Thorn Family, 1830-1840, graphite, ink and watercolour on wove paper lined with newsprint, gift of Richard Thorne, 2003 (2003.2)">
+<figcaption>Family record: Thomas Thorn Family, 1830-1840, graphite, ink and watercolour on wove paper lined with newsprint, gift of Richard Thorne, 2003 (2003.2)</figcaption>
+</figure>
 
 Another of the many treasures in the Loyalist Legacy exhibition was the hand-painted family record of the Thomas Thorne Family.  So far the artist is unidentified, but the attention to detail, the colours and lettering show a very competent hand.  The frame is not original, probably an 1890s replacement for the original and it is clear the record has been cut down to fit the “new” frame.  Perhaps the artist’s signature was lopped off during the re-fit.  The family record was cleaned and re-framed during the exhibition process and is now in good health for the next few decades.  The staining, as a result of an unfortunate sojourn in a pig house, could not be removed as part of the conservation treatment.  But then again, it makes for an interesting story and is part of the object’s history!  The following article is supplied by QCH member Richard Thorne:
 
-[![Photograph: Sarah Titus and Thomas Thorn, c. 1850, gift of Richard Thorne, 2003 (2003.78)](assets/2003-78-sp5MX90PazRM.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2011/09/2003-78.jpg)
-
-Photograph: Sarah Titus and Thomas Thorn, c. 1850, gift of Richard Thorne, 2003 (2003.78)
+<figure>
+<img src="/2011/09/23/assets/2003-78-sp5MX90PazRM.jpg" alt="Photograph: Sarah Titus and Thomas Thorn, c. 1850, gift of Richard Thorne, 2003 (2003.78)">
+<figcaption>Photograph: Sarah Titus and Thomas Thorn, c. 1850, gift of Richard Thorne, 2003 (2003.78)</figcaption>
+</figure>
 
 Thomas Thorne was the second child of Melancthon and Hannah (Butler) Thorne.  He was born on 8 December 1782 in Glen Cove, Long Island NY, died on 18 September 1865 in Thornetown, Johnston Parish, Queens Co NB at age 82, and was buried in Thornetown Baptist Cemetery, Johnston Parish, Queens Co NB. Thomas married Sarah Titus. Sarah was born on 2 January 1788 in Waterborough Parish, Queens Co NB, died on 1 November 1863 in Thornetown, Johnston Parish, Queens Co NB at age 75, and was buried in Thornetown Baptist Cemetery, Johnston Parish, Queens Co NB.
 

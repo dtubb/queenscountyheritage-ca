@@ -21,9 +21,10 @@ Wolastoqiyik and Mi’kmaq were expert artisans in woodworking, pottery, canoe b
 
 Wolastoqiyik and Mi’kmaq, from the time of their earliest ancestors, developed a way of life ideally suited to the environment of the Maritime region.  They knew their surroundings well and based their knowledge on lifelong observations.  They were always able to tap the most plentiful species of fish and game, grains and seeds, fruits and vegetables.
 
-![Pottery sherds](assets/1986-9-30-KOM3Kx5TPmAd.jpg)
-
-pottery sherds
+<figure>
+<img src="/2017/05/30/assets/1986-9-30-KOM3Kx5TPmAd.jpg" alt="Pottery sherds">
+<figcaption>pottery sherds</figcaption>
+</figure>
 
 Pottery shards, stone tools and implements recovered from the local area evoke an appreciation of day to day life.  Clay pots were used for cooking or for storing food and water.  Arrow and spearheads, axes and scrapers reveal a sophisticated and changing society.  Where the items are found suggest the location of camp or community sites.  Implements used to shape and refine other tools convey a highly skilled and inventive people.  Tools made from non-local stone indicate a vast trading and communication network.   And when people make by hand everything they use, the objects often have the qualities of works of art.
 
@@ -31,9 +32,10 @@ Some of the only decorative work surviving from ancient times is that found on p
 
 First Nations cultures have long made objects that are practical, meaningful and aesthetically pleasing using a variety of complex techniques.  Each finely worked piece is testimony to knowledge that goes back thousands of years. Europeans brought new materials and new tools, and aboriginal peoples quickly adopted the ones they found useful and attractive. Many of the old skills and crafts survived, however, because they met people’s needs better than European techniques.  From these beautifully detailed objects, it is clear Wolastoqiyik and Mi’kmaq strove for excellence in workmanship and maintained an emotional and spiritual connection with what they made.
 
-![Quill work box, c. 1850](assets/2004-13-Q9smyaL5ibL0.jpg)
-
-Mi’kmaq or Wolastoqiyik, quill work box, c. 1850
+<figure>
+<img src="/2017/05/30/assets/2004-13-Q9smyaL5ibL0.jpg" alt="Quill work box, c. 1850">
+<figcaption>Mi’kmaq or Wolastoqiyik, quill work box, c. 1850</figcaption>
+</figure>
 
 First Nations used many ingenious methods to make and decorate household items.  Common examples were curves, geometrical designs or pictures of animals that had special cultural significance for the person making or using them.  From these patterns and designs developed the double-curve motif, which is the most popular form used today.  Clothing was made by women from furs or tanned hides.  Needles could be made from bones with sinew used to sew skins and hides and spruce root for birch bark.  Birch bark was used in making all kinds of containers from cooking pots to plates to boxes and baskets, as well as in wigwam and canoe construction.  Birch bark might be painted or decorated with designs by scraping away the darker underside of the bark to expose the lighter bark underneath.  Weaving materials included reeds, cattails, quills and even moose hair.  First Nations people were weaving with plant fibres long before European contact, but the production of woven splint baskets may have been introduced by the new settlers.  Quill work, a painstaking task, was probably first developed by Mi’kmaq women about the time of European contact, and then later adopted by other aboriginal craftspeople to the west.
 

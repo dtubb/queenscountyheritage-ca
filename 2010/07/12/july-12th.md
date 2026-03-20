@@ -15,8 +15,16 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/07/12/july-12th/
 ---
-[![](assets/2009-32-12611-wAqqmjs4ESDc.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2009-32-12611.jpg)Today in Queens County History we have the handwritten marriage certificate marriage certificate, John Clarke to Ann (Nancy) Appleby, 12 July 1837 as well as two photos of the maybe not so distant past.
+<figure>
+<img src="/2010/07/12/assets/2009-32-12611-wAqqmjs4ESDc.jpg" alt="">
+</figure>
 
-[![](assets/2005-107-61-Xl3DMAFjVJxg.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/07/2005-107-61.jpg)July 12 Celebration, 1922  with T.M. Todd rowing and Jim Bond dressed as a clown, Cambridge-Narrows, Queens County, New Brunswick.  ![](assets/2005-107-81-65dKciIw232k.jpg)Also, 12th of July Parade, this photo of the parade going towards the Narrows Bridge.
+Today in Queens County History we have the handwritten marriage certificate marriage certificate, John Clarke to Ann (Nancy) Appleby, 12 July 1837 as well as two photos of the maybe not so distant past.
+
+<figure>
+<img src="/2010/07/12/assets/2005-107-61-Xl3DMAFjVJxg.jpg" alt="">
+</figure>
+
+July 12 Celebration, 1922  with T.M. Todd rowing and Jim Bond dressed as a clown, Cambridge-Narrows, Queens County, New Brunswick.  ![](/2010/07/12/assets/2005-107-81-65dKciIw232k.jpg)Also, 12th of July Parade, this photo of the parade going towards the Narrows Bridge.
 
 On a final note we would like to say thank you to the Gagetown Summer Program for coming in and we hope you enjoyed the tour!

@@ -18,9 +18,10 @@ metadata:
 ---
 Ever wondered if that old thing in the closet is worth anything? What is that thing Grandma kept in the cupboard? Why did Grandpa give me this thing? How is this old object used? When was it made? Who used it? Queens County Heritage and friends in Chipman can help you out!
 
-[![Antiques Identification Clinic](assets/idclinic-UkV4pC9cKQlt.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2015/06/idclinic.jpg)
-
-Antiques Identification Clinic
+<figure>
+<img src="/2015/06/03/assets/idclinic-UkV4pC9cKQlt.jpg" alt="Antiques Identification Clinic">
+<figcaption>Antiques Identification Clinic</figcaption>
+</figure>
 
 On Saturday, 6 June, 10am to 4 pm Queens County Heritage in partnership with the Village of Chipman will be hosting an Antiques Identification and Appraisal Clinic at the Heritage Center, Chipman. Bring along your treasures for an evaluation by experts.   Three items may be evaluated for a charge of $15.
 

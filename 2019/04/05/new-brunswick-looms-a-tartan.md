@@ -19,9 +19,10 @@ metadata:
 ---
 Did you know that 2019 marks the Diamond Anniversary of the New Brunswick Tartan? What began as a special gift from the Royal New Brunswick Regiment to their honourary colonel, Max Aitken Lord Beaverbrook in October 1958, blossomed in 1959 into one of the most recognizable symbols of New Brunswick identity. And all thanks to Patricia Jenkins and the Loomcrofters.
 
-[![Patricia Jenkins with the New Brunswick Tartan, 1960](assets/2015-203-PhN0m4G9W9tA.jpg)](https://queenscountyheritage.wordpress.com/2019/04/05/new-brunswick-looms-a-tartan/2015-203/)
-
-Patricia Jenkins with the New Brunswick Tartan, 1960
+<figure>
+<img src="/2019/04/05/assets/2015-203-PhN0m4G9W9tA.jpg" alt="Patricia Jenkins with the New Brunswick Tartan, 1960">
+<figcaption>Patricia Jenkins with the New Brunswick Tartan, 1960</figcaption>
+</figure>
 
 The following is a transcription of a June 1960 article in the Ottawa Citizen in which Miss Jenkins describes the origins and design of the tartan.  The feature Ottawa Citizen magazine article appeared 11 June 1960. The cover photograph features Sharon McQueen, 14, a Saint John band piper dressed in the new tartan. Main article photograph features Patricia Jenkins holding a New Brunswick Tartan motor rug (see 2014.10.4) seated inside the Loomcrofters Studio.
 
@@ -29,9 +30,10 @@ Transcription: A comparative handful of energetic New Brunswick women, most of w
 
 The idea for the tartan came to Miss Jenkins while she was returning by boat from Grand Manan Island off the New Brunswick coast. As director of The Loomcrofters, a hand-loom weaving organization at Gagetown, she had been commissioned by the Royal New Brunswick Regiment to weave a motor robe for presentation to the regiment’s honorary colonel, Lord Beaverbrook.
 
-[![Sharon McQueen, 14, a Saint John band piper dressed in the new tartan](assets/2015-201-MxsJGKW7jzw1.jpg)](https://queenscountyheritage.wordpress.com/2019/04/05/new-brunswick-looms-a-tartan/2015-201/)
-
-Sharon McQueen, 14, a Saint John band piper dressed in the new tartan
+<figure>
+<img src="/2019/04/05/assets/2015-201-MxsJGKW7jzw1.jpg" alt="Sharon McQueen, 14, a Saint John band piper dressed in the new tartan">
+<figcaption>Sharon McQueen, 14, a Saint John band piper dressed in the new tartan</figcaption>
+</figure>
 
 “The problem was to get the idea out of my head an into cloth,” explained Miss Jenkins. She wrestled with the problem and had soon designed a tartan with symbolic significance. The larger block of the design was forest green, for the province’s vast timberlands. A lighter green stood for the meadows. There was blue for the rivers, lakes and the sea, and gold for the province’s potential wealth. A rich red contained the color of the coat-of-arms and stood for loyalty to crown and country as well as for the proud record of New Brunswick regiments. Beaver brown was included to express appreciation to New Brunswick’s eminent benefactor, Lord Beaverbrook.
 

@@ -16,9 +16,10 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/11/08/lest-we-forget-e-percy-babbitt/
 ---
-[![E. Percy Babbitt medals](assets/1975-62-2-1-FXrSf7dDgvFw.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/11/1975-62-2-1.jpg)
-
-E. Percy Babbitt medals
+<figure>
+<img src="/2010/11/08/assets/1975-62-2-1-FXrSf7dDgvFw.jpg" alt="E. Percy Babbitt medals">
+<figcaption>E. Percy Babbitt medals</figcaption>
+</figure>
 
 In honour of those who served in the cause of Freedom in the 20th century, this week we are launching a series of short stories about some interesting pieces from the Military Collections.  The medals featured in this photograph belonged to E. Percy Babbit, Gagetown, who served in World War I.
 
@@ -26,17 +27,19 @@ Edmund Percy Babbit was born 2 December 1888, the son of Robert Thorn Babbit (18
 
 Percy Babbit joined the war effort, the Canadian Overseas Expeditionary Force, 24 September 1914 and at that time listed his occupation as a steam engineer, marital status as unmarried, and shorted his birth year by two years to 1890.  His father had been dead for many years, so his next of kin was his mother, Mrs. R.T. Babbit.  A slight man, Percy stood at 5 ft. 7 and three quarter inches tall, with a 35 inch waist.  His complexion is noted as medium, eyes hazel, and hair brown.  The full attestation for service was signed off 4 December 1914.  On the attestation, Percy signed his name as Babbitt with two t’s.
 
-[![Dr. AB Walter, Cambridge](assets/1995-30-zWCKJj9LrKl5.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/11/1995-30.jpg)
-
-Dr. AB Walter, Cambridge
+<figure>
+<img src="/2010/11/08/assets/1995-30-zWCKJj9LrKl5.jpg" alt="Dr. AB Walter, Cambridge">
+<figcaption>Dr. AB Walter, Cambridge</figcaption>
+</figure>
 
 Percy’s sister, Ella Pearl (1882-1975) also joined the war effort as a Nursing Sister, 13 April 1915.  She is noted as being 5 ft. 5 inches tall, dark complexion, brown eyes and brown hair; under distintive marks it was noted she had hammer toes on each foot!  In May 1917, she married Dr. Arthur Brittain Walter (1889-1977), of Cambridge.
 
 Fortunately, Percy returned to Gagetown following the the war and married Florence Evelyn Brooks (1900-1967), both living at Gagetown until their deaths in the 1960s.
 
-[![E. Percy Babbitt medals](assets/1975-62-2-11-eJKwqkC9JSbR.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/11/1975-62-2-11.jpg)
-
-E. Percy Babbitt medals
+<figure>
+<img src="/2010/11/08/assets/1975-62-2-11-eJKwqkC9JSbR.jpg" alt="E. Percy Babbitt medals">
+<figcaption>E. Percy Babbitt medals</figcaption>
+</figure>
 
 The Babbit family generously donated Percy’s uniform and medals to the Queens County Museum in 1967. The medals featured here were issued following the end of the war in November 1918.  From left to right, the medals are:
 

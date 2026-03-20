@@ -4,6 +4,8 @@ title: "Virtual Exhibitions"
 permalink: /exhibitions/
 ---
 
+![Virtual Exhibitions](/assets/img/TitleImage.jpg)
+
 Explore our heritage from anywhere with these virtual exhibitions:
 
 ## For the Birds

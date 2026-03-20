@@ -16,15 +16,17 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2010/08/13/news-from-the-flower-house/
 ---
-[![Wendy Nielsen &amp; Friends Concert](assets/img_4616-9ajH7yf6n6Ti.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/img_4616.jpg)
-
-Wendy Nielsen & Friends Concert
+<figure>
+<img src="/2010/08/13/assets/img_4616-9ajH7yf6n6Ti.jpg" alt="Wendy Nielsen &amp; Friends Concert">
+<figcaption>Wendy Nielsen & Friends Concert</figcaption>
+</figure>
 
 Life at the Lakes was a huge success. All events were very well attended, including the new “Making of Anthony’s Art” exhibition which debuted last Saturday here at the Flower House. About 400 people visited the house over the weekend (August 7/8). Many of those visitors also purchased tickets to the _Wendy Nielsen and Friends_ concert that concluded Saturday’s activities. There was so much interest in the concert that we had to print extra tickets! All in all, we sold 220. Wendy Nielsen and her “friends” (pianist Anne Larlee, soprano Lauren Estey, as well as Cambridge-Narrows’ own _Village Idiots_) were very well received.  Proceeds from the concert go towards Life at the Lakes and many thanks to our partners:  the Washademoak Region Chamber of Commerce, the Village of Cambridge-Narrows; and our sponsors: Heritage Canada, Investors Group.
 
-[![Spinner Elizabeth Simms](assets/img_4646-OROKZuGkpuwA.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/img_4646.jpg)
-
-Spinner Elizabeth Simms
+<figure>
+<img src="/2010/08/13/assets/img_4646-OROKZuGkpuwA.jpg" alt="Spinner Elizabeth Simms">
+<figcaption>Spinner Elizabeth Simms</figcaption>
+</figure>
 
 Life at the Lakes also saw a record weekend at the new Flower House gift shop. Sales were no doubt helped by the fact that some of the artisans whose work was for sale were giving on-site demonstrations. This included wool spinner Liz Simms and weaver Dawn Baer, who set up in the Flower House kitchen, as well as blacksmith Roger Small, who set up outside. We really enjoyed having them here with us over the weekend.
 

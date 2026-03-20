@@ -19,9 +19,10 @@ On 6 June 1888, Anna Gertrude Carpenter married Isaac Wellington Carpenter (22 J
 
 Along with having three children of her own with Isaac Carpenter,  Arnold Bertram (19 July 1889 – 1 March 1950), George Browne (born 26 May 1891) and Grace Elizabeth (born 10 September 1905), Gertrude also raised Isaac’s son, Arthur Gladstone (1884 – 7 June 1964), from his first marriage to Ida Edith Worden (c. 1861 – 2 April 1887), the daughter of Gabriel Worden, Lower Kars, Kings County.  Arthur and George went west, Arnold stayed at home and farmed, and daughter Grace became a teacher.  Gertrude Carpenter died 25 June 1937.
 
-[![Gertrude Carpenter Ball Gown](assets/1975-4-19-ZUk5E4jBJ5Wh.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/06/1975-4-19.jpg)
-
-Gertrude Carpenter Ball Gown. Gift of Mrs. Isaac Carpenter, 1974
+<figure>
+<img src="/2010/06/03/assets/1975-4-19-ZUk5E4jBJ5Wh.jpg" alt="Gertrude Carpenter Ball Gown">
+<figcaption>Gertrude Carpenter Ball Gown. Gift of Mrs. Isaac Carpenter, 1974</figcaption>
+</figure>
 
 Gertrude’s black silk and lace dress shows that the women of rural Queens County were not strangers to the latest fashions.  The handmade gown dates to about 1910.  By 1910 women had shaken off the restrictions of Victoriana with looser fitting gowns, simpler decorations and higher waists giving a much more modern silhouette.
 

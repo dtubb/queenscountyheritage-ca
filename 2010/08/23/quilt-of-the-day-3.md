@@ -15,9 +15,10 @@ metadata:
   type: wordpressapi-hosted
   url: https://queenscountyheritage.wordpress.com/2010/08/23/quilt-of-the-day-3/
 ---
-[![Signature Quilt](assets/1999-61-heYVECnA7rvW.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2010/08/1999-61.jpg)
-
-Signature Quilt
+<figure>
+<img src="/2010/08/23/assets/1999-61-heYVECnA7rvW.jpg" alt="Signature Quilt">
+<figcaption>Signature Quilt</figcaption>
+</figure>
 
 The quilt featured today is a bit of a mystery.  It came to Queens County Heritage after being purchased at the auction sale of the estate of Elinor Peters, Queenstown, in 1999.  The vibrant pink and yellow with the blue birds makes for a very striking textile overall.  It is a relatively standard signature or subscription quilt, however the original maker or makers are unknown. The quilting is different throughout, indicating a group effort, not the work of one individual.
 

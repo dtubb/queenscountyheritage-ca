@@ -51,6 +51,10 @@ Contact for appointment.
 
 **Important:** Do not confuse the historic Village of Gagetown with CFB Gagetown, which is the military base.
 
+![Slipp Family Reunion, 2011](/assets/img/slipp_reunion.jpg)
+
+![Life of Anthony Flower](/assets/img/two_marys.jpg)
+
 ## Contact
 
 **Phone:** (506) 488-2483 (seasonal)

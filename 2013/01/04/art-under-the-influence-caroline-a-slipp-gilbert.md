@@ -16,7 +16,9 @@ metadata:
   url: >-
     https://queenscountyheritage.wordpress.com/2013/01/04/art-under-the-influence-caroline-a-slipp-gilbert/
 ---
-[![Caroline A. Slipp Gilbert (1866-1900), painting: Landscape, 1897, oil on board, gift of Doris Neill Brundage, 1995 (1995.64)](assets/13-rFUCifHtLsdf.jpg)](https://queenscountyheritage.wordpress.com/wp-content/uploads/2013/01/13.jpg)
+<figure>
+<img src="/2013/01/04/assets/13-rFUCifHtLsdf.jpg" alt="Caroline A. Slipp Gilbert (1866-1900), painting: Landscape, 1897, oil on board, gift of Doris Neill Brundage, 1995 (1995.64)">
+</figure>
 
 Caroline A. Slipp Gilbert (1866-1900)  
 painting: Landscape, 1897  
